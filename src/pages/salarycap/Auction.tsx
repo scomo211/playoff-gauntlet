@@ -3,7 +3,7 @@ import SalaryCapLayout from '../../components/salarycap/SalaryCapLayout'
 import { PlayerAvatar, RookieBadge } from '../../components/ui'
 import { useAuction } from '../../hooks/useAuction'
 import { useAuctionSounds } from '../../hooks/useAuctionSounds'
-import { calculateSecondsRemaining } from '../../types/auction'
+// Speed mode: No timer needed
 import type { Position } from '../../lib/salarycap-types'
 
 // Constants
@@ -56,7 +56,6 @@ export default function Auction() {
     myOwnerId,
     myOwnerState,
     nominate,
-    placeBid,
   } = useAuction()
 
   const [searchQuery, setSearchQuery] = useState('')
@@ -66,10 +65,8 @@ export default function Auction() {
   const [soldPage, setSoldPage] = useState(0)
   const [showNominateModal, setShowNominateModal] = useState(false)
   const [selectedPlayer, setSelectedPlayer] = useState<typeof availablePlayers[0] | null>(null)
-  const [nominateBidAmount, setNominateBidAmount] = useState('1')
   const [bidding, setBidding] = useState(false)
   const [bidError, setBidError] = useState<string | null>(null)
-  const timerRef = useRef<NodeJS.Timeout | null>(null)
   const bidRef = useRef<HTMLDivElement>(null)
   const prevBid = useRef(0)
 
@@ -78,11 +75,7 @@ export default function Auction() {
   const wasMyTurnRef = useRef(false)
   const wasHighBidderRef = useRef(false)
   const prevBidCountRef = useRef(0)
-  const prevSecondsRef = useRef(0)
   const wonItemRef = useRef<string | null>(null)
-
-  // Timer state
-  const [secondsLeft, setSecondsLeft] = useState(0)
 
   // Countdown timer state for deadline
   const [deadlineTimeLeft, setDeadlineTimeLeft] = useState(() => Math.max(0, DRAFT_DEADLINE.getTime() - Date.now()))
@@ -96,30 +89,7 @@ export default function Auction() {
     return () => clearInterval(id)
   }, [deadlineTimeLeft])
 
-  // Demo timer for preview mode (cycles between 8-20 seconds)
-  const [demoSecondsLeft, setDemoSecondsLeft] = useState(15)
-  useEffect(() => {
-    const id = setInterval(() => {
-      setDemoSecondsLeft(prev => {
-        if (prev <= 1) return 20
-        return prev - 1
-      })
-    }, 1000)
-    return () => clearInterval(id)
-  }, [])
-
-  // Update timer every 100ms
-  useEffect(() => {
-    if (!currentItem?.timer_end_at) {
-      setSecondsLeft(0)
-      return
-    }
-    setSecondsLeft(calculateSecondsRemaining(currentItem.timer_end_at))
-    const interval = setInterval(() => {
-      setSecondsLeft(calculateSecondsRemaining(currentItem.timer_end_at))
-    }, 100)
-    return () => clearInterval(interval)
-  }, [currentItem?.timer_end_at])
+  // Speed mode: No auction timer needed
 
   // Bump animation when bid changes
   useEffect(() => {
@@ -179,13 +149,7 @@ export default function Auction() {
     wasHighBidderRef.current = amHighBidder
   }, [amHighBidder, currentItem, playSound])
 
-  // Sound: timer tick in last 5 seconds
-  useEffect(() => {
-    if (secondsLeft <= 5 && secondsLeft > 0 && secondsLeft < prevSecondsRef.current) {
-      playSound('tick')
-    }
-    prevSecondsRef.current = secondsLeft
-  }, [secondsLeft, playSound])
+  // Speed mode: No timer tick sound needed
 
   // Sound: you won the auction (needs currentItem which comes from useAuction)
   const isItemSoldToMe = currentItem?.status === 'sold' &&
@@ -222,61 +186,26 @@ export default function Auction() {
     setPlayerPage(0)
   }, [searchQuery, positionFilter, rookiesOnly])
 
-  // Auto-close auction when timer expires
-  // The API sets celebration_end_at which all clients can see via real-time
-  useEffect(() => {
-    if (!currentItem || currentItem.status !== 'active') return
-
-    const checkTimer = async () => {
-      const remaining = calculateSecondsRemaining(currentItem.timer_end_at)
-      if (remaining <= 0) {
-        // Call close - celebration is handled server-side via celebration_end_at
-        await fetch('/api/auction-close', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ auction_item_id: currentItem.id }),
-        })
-      }
-    }
-
-    timerRef.current = setInterval(checkTimer, 500)
-    return () => {
-      if (timerRef.current) clearInterval(timerRef.current)
-    }
-  }, [currentItem])
-
-  const handleBid = async (amount: number) => {
-    if (!currentItem) return
-    setBidding(true)
-    setBidError(null)
-
-    const result = await placeBid(amount)
-    if (result.error) {
-      setBidError(result.error)
-    }
-    setBidding(false)
-  }
+  // Speed mode: No auto-close needed - items are sold instantly on nomination
 
   const handleNominate = async () => {
     if (!selectedPlayer) return
     setBidding(true)
     setBidError(null)
 
-    const amount = parseInt(nominateBidAmount, 10) || 1
-    const result = await nominate(selectedPlayer.id, amount)
+    // Speed mode: All picks are $1, no bid amount needed
+    const result = await nominate(selectedPlayer.id, 1)
     if (result.error) {
       setBidError(result.error)
     } else {
       setShowNominateModal(false)
       setSelectedPlayer(null)
-      setNominateBidAmount('1')
     }
     setBidding(false)
   }
 
   const openNominateModal = (player: typeof availablePlayers[0]) => {
     setSelectedPlayer(player)
-    setNominateBidAmount('1')
     setBidError(null)
     setShowNominateModal(true)
   }
@@ -302,15 +231,9 @@ export default function Auction() {
   const displayResults = showDemo ? DEMO_RESULTS : recentResults
 
   const isHighBidder = showDemo ? false : currentItem?.current_high_bidder === myOwnerId
-  const canBid = !showDemo && auctionActive && currentItem && !isHighBidder && myOwnerState && myOwnerState.rosterSlotsRemaining > 0
   const canNominate = !showDemo && auctionActive && isMyTurn && !currentItem
 
-  // Clock state - use demo timer when in preview mode
-  const displaySecondsLeft = showDemo ? demoSecondsLeft : secondsLeft
-  const totalSeconds = auction?.timer_duration || 30
-  const pct = totalSeconds > 0 ? (displaySecondsLeft / totalSeconds) * 100 : 0
-  const clockWarn = displaySecondsLeft <= 10 && displaySecondsLeft > 3
-  const clockCrit = displaySecondsLeft <= 3 && displaySecondsLeft > 0
+  // Speed mode - no timer needed
   const isSold = !showDemo && currentItem?.status === 'sold'
   // Server-side celebration: check if sold item has celebration_end_at in the future
   const isInCelebration = !showDemo && currentItem?.status === 'sold' &&
@@ -456,50 +379,16 @@ export default function Auction() {
                         )}
                       </div>
 
-                      {/* Clock row */}
-                      <div className="grid grid-cols-[1fr_auto] gap-[14px] items-center mt-[18px]">
-                        <div className={`h-[7px] rounded-full bg-hairline overflow-hidden ${!showingCelebration && !auctionPaused && clockCrit ? 'crit' : !showingCelebration && !auctionPaused && clockWarn ? 'warn' : ''}`}>
-                          <i
-                            className={`block h-full rounded-full transition-[width] duration-[900ms] ease-linear ${
-                              showingCelebration ? 'bg-gold-500' : auctionPaused ? 'bg-amber' : clockCrit ? 'bg-flag' : clockWarn ? 'bg-amber' : 'bg-field-500'
-                            }`}
-                            style={{ width: showingCelebration ? '100%' : isSold ? '0%' : auctionPaused ? '50%' : `${pct}%` }}
-                          />
-                        </div>
-                        <div className={`min-w-[118px] text-right font-data font-bold text-[19px] tabular-nums ${
-                          showingCelebration || isSold ? 'text-gold-500' : auctionPaused ? 'text-amber' : clockCrit ? 'text-flag animate-pulse' : clockWarn ? 'text-amber' : 'text-field-500'
+                      {/* Status row - Speed mode (no timer) */}
+                      <div className="flex justify-center items-center mt-[18px]">
+                        <div className={`font-data font-bold text-[19px] tabular-nums ${
+                          showingCelebration || isSold ? 'text-gold-500' : auctionPaused ? 'text-amber' : 'text-field-500'
                         }`}>
-                          {showingCelebration || isSold ? 'SOLD' : auctionPaused ? 'PAUSED' : `0:${String(displaySecondsLeft).padStart(2, '0')}${clockWarn ? ' ONCE' : ''}${clockCrit ? ' TWICE' : ''}`}
+                          {showingCelebration || isSold ? 'SOLD' : auctionPaused ? 'PAUSED' : 'SPEED DRAFT'}
                         </div>
                       </div>
 
-                      {/* Action row - hide during celebration */}
-                      {!showingCelebration && (() => {
-                        const nextBid = (displayItem?.current_bid || 0) + 1
-                        const plus5Bid = (displayItem?.current_bid || 0) + 5
-                        const maxBid = myOwnerState?.maxBid || 0
-                        const canBidPlus1 = canBid && nextBid <= maxBid
-                        const canBidPlus5 = canBid && plus5Bid <= maxBid
-
-                        return (
-                          <div className="flex gap-[9px] items-center mt-[16px]">
-                            <button
-                              onClick={() => !showDemo && displayItem && handleBid(nextBid)}
-                              disabled={!canBidPlus1 || bidding || showDemo}
-                              className="flex-1 bg-field-500 text-[#04150c] font-data font-bold text-[17px] py-[17px] rounded-[13px] hover:bg-field-600 disabled:opacity-40 disabled:pointer-events-none transition-colors"
-                            >
-                              Bid ${nextBid}
-                            </button>
-                            <button
-                              onClick={() => handleBid(plus5Bid)}
-                              disabled={!canBidPlus5 || bidding || showDemo}
-                              className="w-[70px] bg-field-500/20 text-field-500 font-data font-bold text-[15px] py-[17px] rounded-[13px] hover:bg-field-500/30 disabled:opacity-40 disabled:pointer-events-none transition-colors"
-                            >
-                              +$5
-                            </button>
-                          </div>
-                        )
-                      })()}
+                      {/* Speed mode: No bid buttons needed - picks are instant */}
 
                       {/* Celebration overlay with winner info */}
                       {showingCelebration && (
@@ -512,7 +401,7 @@ export default function Auction() {
                           </div>
                           {currentNominator && (
                             <div className="font-data text-[11px] text-fg-subtle mt-[10px] pt-[10px] border-t border-gold-500/20">
-                              Up next to nominate: <span className="font-semibold text-fg">{currentNominator.owner_name}</span>
+                              Up next to pick: <span className="font-semibold text-fg">{currentNominator.owner_name}</span>
                             </div>
                           )}
                         </div>
@@ -549,8 +438,8 @@ export default function Auction() {
                   </>
                 ) : (
                   <>
-                    <p className="text-fg-muted text-[16px] font-medium mb-2">Waiting for nomination...</p>
-                    <p className="text-fg font-semibold">{currentNominator?.owner_name} is up to nominate</p>
+                    <p className="text-fg-muted text-[16px] font-medium mb-2">Waiting for pick...</p>
+                    <p className="text-fg font-semibold">{currentNominator?.owner_name} is up to pick</p>
                   </>
                 )}
               </div>
@@ -731,7 +620,7 @@ export default function Auction() {
 
           {canNominate && (
             <div className="mt-4 p-3 bg-field-500/15 border border-field-500/30 rounded-[13px] text-center">
-              <p className="font-data text-[12px] font-semibold text-field-500">It's your turn to nominate! Click a player above.</p>
+              <p className="font-data text-[12px] font-semibold text-field-500">It's your turn to pick! Click a player above.</p>
             </div>
           )}
         </div>
@@ -920,11 +809,11 @@ export default function Auction() {
         </div>
       </div>
 
-      {/* Nominate Modal */}
+      {/* Pick Player Modal (Speed Mode) */}
       {showNominateModal && selectedPlayer && (
         <div className="fixed inset-0 bg-black/70 flex items-center justify-center z-50">
           <div className="bg-surface-panel border border-hairline rounded-[18px] p-[24px] max-w-[400px] w-full mx-4 shadow-xl">
-            <h3 className="font-display font-semibold text-[18px] mb-[20px]">Nominate Player</h3>
+            <h3 className="font-display font-semibold text-[18px] mb-[20px]">Pick Player</h3>
             <div className="flex items-center gap-[16px] mb-[24px]">
               <PlayerAvatar
                 name={selectedPlayer.name}
@@ -941,26 +830,10 @@ export default function Auction() {
               </div>
             </div>
 
-            <div className="mb-[24px]">
-              <label className="block font-data text-[10.5px] tracking-[0.14em] uppercase text-fg-subtle mb-[8px]">
-                Opening Bid
-              </label>
-              <div className="flex items-center gap-[8px]">
-                <span className="font-data text-[24px] font-bold text-fg-muted">$</span>
-                <input
-                  type="number"
-                  min="1"
-                  value={nominateBidAmount}
-                  onChange={(e) => setNominateBidAmount(e.target.value)}
-                  onFocus={(e) => e.target.select()}
-                  className="flex-1 px-[16px] py-[14px] bg-surface-well border border-hairline-strong rounded-[13px] text-fg font-data text-[24px] font-bold tabular-nums"
-                />
-              </div>
-              {myOwnerState && (
-                <p className="font-data text-[11px] text-fg-subtle mt-[8px]">
-                  Your max bid: <span className="font-bold text-gold-500">${myOwnerState.maxBid}</span>
-                </p>
-              )}
+            <div className="mb-[24px] p-[16px] bg-field-500/10 border border-field-500/30 rounded-[13px] text-center">
+              <p className="font-data text-[13px] text-field-500 font-semibold">
+                This player will be added to your roster for <span className="text-gold-500">$1</span>
+              </p>
             </div>
 
             {bidError && (
@@ -984,7 +857,7 @@ export default function Auction() {
                 disabled={bidding}
                 className="flex-1 px-[16px] py-[14px] bg-field-500 text-[#04150c] font-bold rounded-[13px] hover:bg-field-600 disabled:opacity-50 transition-colors"
               >
-                {bidding ? 'Nominating...' : 'Nominate'}
+                {bidding ? 'Picking...' : 'Pick Player'}
               </button>
             </div>
           </div>
