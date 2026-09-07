@@ -212,57 +212,26 @@ export default function Auction() {
             ))}
           </div>
 
-          {/* Grouped by position */}
-          {positionFilter === 'ALL' ? (
-            // Show all positions as separate sections
-            ['QB', 'RB', 'WR', 'TE'].map(position => {
-              const positionResults = groupedByPosition[position] || []
-              if (positionResults.length === 0) return null
-
-              const positionTotal = positionResults.reduce((sum, r) => sum + r.winning_bid, 0)
-              const positionAvg = Math.round(positionTotal / positionResults.length)
-
-              return (
-                <div key={position} className="mb-[28px]">
-                  <div className="flex justify-between items-baseline pb-[10px] border-b border-hairline-strong mb-[8px]">
-                    <div className="flex items-center gap-[12px]">
-                      <h2 className="font-display font-semibold text-[18px]">{position}</h2>
-                      <span className="font-data text-[11px] text-fg-subtle">{positionResults.length} players</span>
-                    </div>
-                    <div className="font-data text-[11px] text-fg-subtle">
-                      Total <span className="font-bold text-gold-500">${positionTotal}</span>
-                      {' · '}Avg <span className="font-bold">${positionAvg}</span>
-                    </div>
-                  </div>
-
-                  <div className="space-y-[2px]">
-                    {positionResults.map((result, idx) => (
-                      <PositionResultRow key={result.id} result={result} rank={idx + 1} />
-                    ))}
-                  </div>
-                </div>
-              )
-            })
-          ) : (
-            // Show single filtered position
-            <div>
-              <div className="flex justify-between items-baseline pb-[10px] border-b border-hairline-strong mb-[8px]">
-                <div className="flex items-center gap-[12px]">
-                  <h2 className="font-display font-semibold text-[18px]">{positionFilter}</h2>
-                  <span className="font-data text-[11px] text-fg-subtle">{filteredResults.length} players</span>
-                </div>
-                <div className="font-data text-[11px] text-fg-subtle">
-                  Total <span className="font-bold text-gold-500">${filteredResults.reduce((s, r) => s + r.winning_bid, 0)}</span>
-                </div>
+          {/* Results list */}
+          <div>
+            <div className="flex justify-between items-baseline pb-[10px] border-b border-hairline-strong mb-[8px]">
+              <div className="flex items-center gap-[12px]">
+                <h2 className="font-display font-semibold text-[18px]">
+                  {positionFilter === 'ALL' ? 'All Players' : positionFilter}
+                </h2>
+                <span className="font-data text-[11px] text-fg-subtle">{filteredResults.length} players</span>
               </div>
-
-              <div className="space-y-[2px]">
-                {filteredResults.map((result, idx) => (
-                  <PositionResultRow key={result.id} result={result} rank={idx + 1} />
-                ))}
+              <div className="font-data text-[11px] text-fg-subtle">
+                Total <span className="font-bold text-gold-500">${filteredResults.reduce((s, r) => s + r.winning_bid, 0)}</span>
               </div>
             </div>
-          )}
+
+            <div className="space-y-[2px]">
+              {filteredResults.map((result, idx) => (
+                <PositionResultRow key={result.id} result={result} rank={idx + 1} showPosition={positionFilter === 'ALL'} />
+              ))}
+            </div>
+          </div>
         </div>
 
         {/* Sidebar - Owner Leaderboard */}
@@ -332,7 +301,7 @@ export default function Auction() {
 }
 
 // Individual result row component
-function PositionResultRow({ result, rank }: { result: AuctionResult; rank: number }) {
+function PositionResultRow({ result, rank, showPosition = false }: { result: AuctionResult; rank: number; showPosition?: boolean }) {
   return (
     <div className="grid grid-cols-[28px_38px_1fr_auto_80px] gap-[10px] items-center py-[10px] border-b border-hairline last:border-none hover:bg-surface-well/30 transition-colors">
       {/* Rank */}
@@ -357,6 +326,7 @@ function PositionResultRow({ result, rank }: { result: AuctionResult; rank: numb
           {result.player?.is_rookie && <RookieBadge />}
         </div>
         <div className="font-data text-[10px] text-fg-subtle mt-[1px]">
+          {showPosition && <span className="font-bold mr-[4px]">{result.player?.position}</span>}
           {result.player?.nfl_team || 'FA'}
         </div>
       </div>
