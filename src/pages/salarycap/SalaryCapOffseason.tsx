@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import { useParams } from 'react-router-dom'
 import SalaryCapLayout from '../../components/salarycap/SalaryCapLayout'
 import SalaryCapPreDraft from './SalaryCapPreDraft'
+import KickoffCountdown from '../../components/salarycap/KickoffCountdown'
 import { CapLedgerBar, PlayerAvatar, RookieBadge } from '../../components/ui'
 import {
   useSalaryCapTeam,
@@ -102,6 +103,65 @@ function Dots({ years, kind = 'on', dimmed = false }: { years: number; kind?: 'o
   )
 }
 
+// Interactive contract length selector for auction-drafted players
+function SelectableDots({
+  years,
+  isRookie,
+  onChange,
+  disabled = false,
+}: {
+  years: number
+  isRookie: boolean
+  onChange: (years: number) => void
+  disabled?: boolean
+}) {
+  // Available options: 1, 2, 3 for non-rookies; 1, 2, 3, 5 for rookies (no 4-year option)
+  const options = isRookie ? [1, 2, 3, 5] : [1, 2, 3]
+
+  return (
+    <div className="flex gap-[9px]">
+      {[0, 1, 2, 3, 4].map(i => {
+        const dotYear = i + 1
+        const isSelectable = options.includes(dotYear)
+        const isSelected = i < years
+        const isFilled = isSelected
+
+        return (
+          <button
+            key={i}
+            type="button"
+            disabled={disabled || !isSelectable}
+            onClick={() => {
+              if (!disabled && isSelectable) {
+                // Toggle: if clicking on the last filled dot, set to previous option
+                // Otherwise set to clicked position
+                if (i + 1 === years && i > 0) {
+                  // Find the previous valid option
+                  const prevOptions = options.filter(o => o < years)
+                  const prevYear = prevOptions.length > 0 ? Math.max(...prevOptions) : options[0]
+                  onChange(prevYear)
+                } else {
+                  onChange(dotYear)
+                }
+              }
+            }}
+            className={`w-[11px] h-[11px] rounded-full border transition-all ${
+              isFilled
+                ? 'bg-sky-500 border-sky-500'
+                : isSelectable
+                  ? disabled
+                    ? 'bg-[#242c37] border-[#2c3542]'
+                    : 'bg-[#242c37] border-[#2c3542] hover:border-sky-500/50 cursor-pointer'
+                  : 'bg-[#1a1f26] border-[#1a1f26]'
+            }`}
+            title={isSelectable ? `${dotYear} year${dotYear > 1 ? 's' : ''}` : undefined}
+          />
+        )
+      })}
+    </div>
+  )
+}
+
 // Types for free agent pickups
 interface FaPickup {
   id: string
@@ -141,6 +201,9 @@ export default function SalaryCapOffseason() {
   // Draft availability state
   const [draftAvailability, setDraftAvailability] = useState<string[]>([])
   const [savingAvailability, setSavingAvailability] = useState(false)
+
+  // Contract length selections for auction-drafted players
+  const [contractYears, setContractYears] = useState<Record<string, number>>({})
 
   // Countdown timer state
   const [timeLeft, setTimeLeft] = useState(() => Math.max(0, ROSTER_LOCK_DEADLINE.getTime() - Date.now()))
@@ -214,11 +277,19 @@ export default function SalaryCapOffseason() {
     if (!contracts.length) return
 
     const initialDecisions: Record<string, 'keep' | 'cut'> = {}
+    const initialContractYears: Record<string, number> = {}
+
     contracts.forEach(c => {
       // Use existing offseason_decision if set, otherwise default to 'keep'
       initialDecisions[c.id] = c.offseason_decision === 'cut' ? 'cut' : 'keep'
+
+      // Initialize contract years for auction-drafted players
+      if (c.acquisition_type === 'auction') {
+        initialContractYears[c.id] = c.years_total || 1
+      }
     })
     setDecisions(initialDecisions)
+    setContractYears(initialContractYears)
 
     // Find if anyone is already franchise tagged
     const tagged = contracts.find(c => c.is_franchise_tagged)
@@ -234,7 +305,7 @@ export default function SalaryCapOffseason() {
     setPickupDecisions(initialPickupDecisions)
   }, [faPickups])
 
-  // If offseason is finalized, show the pre-draft view instead
+  // If offseason is finalized, show pre-draft/post-draft view (handles both)
   // This must come AFTER all hooks to satisfy React's rules of hooks
   if (settings?.offseason_finalized) {
     return <SalaryCapPreDraft />
@@ -295,6 +366,18 @@ export default function SalaryCapOffseason() {
         await supabase
           .from('salarycap_contracts')
           .update({ offseason_decision: decision })
+          .eq('id', contractId)
+      }
+
+      // Update contract years for auction-drafted players
+      for (const [contractId, years] of Object.entries(contractYears)) {
+        await supabase
+          .from('salarycap_contracts')
+          .update({
+            years_total: years,
+            years_remaining: years,
+            updated_at: new Date().toISOString(),
+          })
           .eq('id', contractId)
       }
 
@@ -508,15 +591,30 @@ export default function SalaryCapOffseason() {
         <div className="grid grid-cols-[1fr_268px] gap-[26px] items-start max-[900px]:grid-cols-1">
           {/* Main content */}
           <div>
+            {/* Kickoff Countdown */}
+            <KickoffCountdown />
+
             {/* Under Contract Section */}
-            {activeContracts.length > 0 && (
+            {activeContracts.length > 0 && (() => {
+              const auctionDraftedCount = activeContracts.filter(c => c.acquisition_type === 'auction').length
+              return (
               <div className="mt-0">
                 <div className="flex justify-between items-baseline pb-[10px] border-b border-hairline-strong mb-[3px]">
                   <div>
                     <h2 className="font-display font-semibold text-[18px]">Under contract</h2>
-                    <div className="text-[11.5px] text-fg-subtle mt-[3px]">Keep at current salary, or cut and take the dead cap hit.</div>
+                    <div className="text-[11.5px] text-fg-subtle mt-[3px]">
+                      {auctionDraftedCount > 0 && isMyTeam ? (
+                        <>Click the dots on <span className="text-sky-400">newly drafted</span> players to set contract length (1-3 years, or 5 for rookies).</>
+                      ) : (
+                        <>Keep at current salary, or cut and take the dead cap hit.</>
+                      )}
+                    </div>
                   </div>
-                  <div className="font-data text-[10.5px] tracking-[0.1em] text-fg-subtle">{keptCount} KEPT · {cutCount} CUT</div>
+                  <div className="font-data text-[10.5px] tracking-[0.1em] text-fg-subtle">
+                    {auctionDraftedCount > 0 && <span className="text-sky-400">{auctionDraftedCount} NEW</span>}
+                    {auctionDraftedCount > 0 && ' · '}
+                    {keptCount} KEPT · {cutCount} CUT
+                  </div>
                 </div>
 
                 {/* Year header */}
@@ -537,11 +635,16 @@ export default function SalaryCapOffseason() {
                   const isCut = decisions[contract.id] === 'cut'
                   const deadPerYear = Math.ceil(DEAD_CAP_RATE * contract.salary)
                   const net = contract.salary - deadPerYear // Net freed this year = salary minus per-year dead cap
+                  const isAuctionDrafted = contract.acquisition_type === 'auction'
+                  const isRookie = contract.player?.is_rookie || false
+                  const displayYears = isAuctionDrafted ? (contractYears[contract.id] || contract.years_remaining) : contract.years_remaining
 
                   return (
                     <div
                       key={contract.id}
-                      className={`grid grid-cols-[42px_1fr_112px_54px_126px] gap-[13px] items-center py-[12px] border-b border-hairline last:border-none max-[700px]:grid-cols-[38px_1fr_62px] max-[700px]:gap-[11px] ${isCut ? 'cutting' : ''}`}
+                      className={`grid grid-cols-[42px_1fr_112px_54px_126px] gap-[13px] items-center py-[12px] border-b border-hairline last:border-none max-[700px]:grid-cols-[38px_1fr_62px] max-[700px]:gap-[11px] ${isCut ? 'cutting' : ''} ${
+                        isAuctionDrafted ? 'bg-sky-500/[0.04] mx-[-12px] px-[12px] rounded-[9px] border-sky-500/20' : ''
+                      }`}
                     >
                       <PlayerAvatar
                         name={contract.player?.name || 'Unknown'}
@@ -553,17 +656,32 @@ export default function SalaryCapOffseason() {
                       <div>
                         <div className={`text-[14px] font-semibold ${isCut ? 'line-through text-fg-subtle' : 'text-fg'}`}>
                           {contract.player?.name || 'Unknown Player'}
-                          {contract.player?.is_rookie && <RookieBadge />}
+                          {isRookie && <RookieBadge />}
+                          {isAuctionDrafted && (
+                            <span className="ml-[6px] px-[5px] py-[1px] text-[9px] font-bold bg-sky-500/20 text-sky-400 rounded-[4px] uppercase tracking-[0.05em]">
+                              New
+                            </span>
+                          )}
                         </div>
                         <div className="font-data text-[10.5px] text-fg-subtle mt-[2px]">
                           {contract.player?.nfl_team || 'FA'}
-                          {contract.acquisition_year && ` · signed ${contract.acquisition_year}`}
+                          {contract.acquisition_year && ` · drafted ${contract.acquisition_year}`}
                         </div>
                       </div>
 
-                      <Dots years={contract.years_remaining} dimmed={isCut} />
+                      {/* Show interactive dots for auction-drafted players, regular dots otherwise */}
+                      {isAuctionDrafted && isMyTeam ? (
+                        <SelectableDots
+                          years={displayYears}
+                          isRookie={isRookie}
+                          onChange={(years) => setContractYears(prev => ({ ...prev, [contract.id]: years }))}
+                          disabled={isCut}
+                        />
+                      ) : (
+                        <Dots years={displayYears} dimmed={isCut} />
+                      )}
 
-                      <div className={`text-right font-data font-bold text-[17px] tabular-nums ${isCut ? 'text-fg-subtle' : 'text-fg'}`}>
+                      <div className={`text-right font-data font-bold text-[17px] tabular-nums ${isCut ? 'text-fg-subtle' : isAuctionDrafted ? 'text-sky-400' : 'text-fg'}`}>
                         ${contract.salary}
                       </div>
 
@@ -608,7 +726,7 @@ export default function SalaryCapOffseason() {
                   )
                 })}
               </div>
-            )}
+            )})()}
 
             {/* Franchise Tag Section */}
             {expiredContracts.length > 0 && (

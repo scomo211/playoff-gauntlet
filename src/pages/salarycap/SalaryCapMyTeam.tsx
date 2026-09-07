@@ -1,6 +1,7 @@
 import SalaryCapLayout from '../../components/salarycap/SalaryCapLayout'
 import CapMeter from '../../components/salarycap/CapMeter'
 import RosterTable from '../../components/salarycap/RosterTable'
+import KickoffCountdown from '../../components/salarycap/KickoffCountdown'
 import { useSalaryCapSettings, useSalaryCapMyTeam } from '../../hooks/useSalaryCap'
 
 export default function SalaryCapMyTeam() {
@@ -37,6 +38,7 @@ export default function SalaryCapMyTeam() {
 
   return (
     <SalaryCapLayout>
+      <KickoffCountdown />
       <div className="space-y-6">
         {/* Header */}
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">

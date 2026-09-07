@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import { useParams } from 'react-router-dom'
 import SalaryCapLayout from '../../components/salarycap/SalaryCapLayout'
 import PlayerCard from '../../components/salarycap/PlayerCard'
+import KickoffCountdown from '../../components/salarycap/KickoffCountdown'
 import { CapLedgerBar, PlayerAvatar, RookieBadge } from '../../components/ui'
 import {
   useSalaryCapTeam,
@@ -9,6 +10,7 @@ import {
   useIsSalaryCapOwner,
   useSalaryCapSettings,
 } from '../../hooks/useSalaryCap'
+import { supabase } from '../../lib/supabase'
 import { ROSTER_MAX, BASE_CAP, money } from '../../lib/cap'
 
 // Draft date: Sunday, August 23rd, 2026 at 8:00 PM ET
@@ -37,14 +39,14 @@ const POSITIONS = [
 ]
 
 
-// Contract dots
+// Contract dots - standardized size, larger on mobile for tapping
 function Dots({ years, isTag = false }: { years: number; isTag?: boolean }) {
   return (
-    <div className="flex gap-[9px]">
+    <div className="flex gap-[4px] sm:gap-[9px]">
       {[0, 1, 2, 3, 4].map(i => (
         <i
           key={i}
-          className={`block w-[11px] h-[11px] rounded-full border ${
+          className={`block w-[14px] h-[14px] sm:w-[11px] sm:h-[11px] rounded-full border ${
             i < years
               ? isTag
                 ? 'bg-gold-500 border-gold-500'
@@ -100,8 +102,10 @@ interface Contract {
   id: string
   player_id: string
   salary: number
+  years_total: number
   years_remaining: number
   is_franchise_tagged: boolean
+  acquisition_type: string | null
   acquisition_year: number | null
   player?: {
     name: string
@@ -110,6 +114,55 @@ interface Contract {
     is_rookie?: boolean
     sleeper_player_id?: string
   } | null
+}
+
+// Interactive contract length selector for auction-drafted players
+function SelectableDots({
+  years,
+  isRookie,
+  onChange,
+  disabled = false,
+}: {
+  years: number
+  isRookie: boolean
+  onChange: (years: number) => void
+  disabled?: boolean
+}) {
+  // Available options: 1, 2, 3 for non-rookies; 1, 2, 3, 5 for rookies (no 4-year option)
+  const options = isRookie ? [1, 2, 3, 5] : [1, 2, 3]
+
+  return (
+    <div className="flex gap-[4px] sm:gap-[9px]">
+      {[0, 1, 2, 3, 4].map(i => {
+        const dotYear = i + 1
+        const isSelectable = options.includes(dotYear)
+        const isFilled = i < years
+
+        return (
+          <button
+            key={i}
+            type="button"
+            disabled={disabled || !isSelectable}
+            onClick={() => {
+              if (!disabled && isSelectable) {
+                onChange(dotYear)
+              }
+            }}
+            className={`w-[14px] h-[14px] sm:w-[11px] sm:h-[11px] rounded-full border transition-all ${
+              isFilled
+                ? 'bg-sky-500 border-sky-500'
+                : isSelectable
+                  ? disabled
+                    ? 'bg-[#242c37] border-[#2c3542]'
+                    : 'bg-[#242c37] border-[#2c3542] hover:border-sky-500/50 cursor-pointer active:scale-110'
+                  : 'bg-[#1a1f26] border-[#1a1f26]'
+            }`}
+            title={isSelectable ? `${dotYear} year${dotYear > 1 ? 's' : ''}` : undefined}
+          />
+        )
+      })}
+    </div>
+  )
 }
 
 export default function SalaryCapPreDraft() {
@@ -136,6 +189,46 @@ export default function SalaryCapPreDraft() {
     position: string
   } | null>(null)
 
+  // Auction status and contract length selection
+  const [auctionCompleted, setAuctionCompleted] = useState(false)
+  const [contractYears, setContractYears] = useState<Record<string, number>>({})
+  const [saving, setSaving] = useState(false)
+  const [saveSuccess, setSaveSuccess] = useState(false)
+
+  // Check if auction is completed
+  useEffect(() => {
+    async function checkAuctionStatus() {
+      try {
+        const { data } = await supabase
+          .from('salarycap_auction')
+          .select('status')
+          .order('created_at', { ascending: false })
+          .limit(1)
+          .single()
+
+        setAuctionCompleted(data?.status === 'completed')
+      } catch {
+        setAuctionCompleted(false)
+      }
+    }
+    checkAuctionStatus()
+  }, [])
+
+  // Initialize contract years for newly drafted players (this year only)
+  useEffect(() => {
+    if (!contracts?.length || !auctionCompleted) return
+
+    const currentYear = settings?.current_season || 2026
+    const initial: Record<string, number> = {}
+    contracts.forEach(c => {
+      // Only include players drafted at THIS auction
+      if ((c as Contract).acquisition_type === 'auction' && c.acquisition_year === currentYear) {
+        initial[c.id] = c.years_total || 1
+      }
+    })
+    setContractYears(initial)
+  }, [contracts, auctionCompleted, settings?.current_season])
+
   // Update countdown every second
   useEffect(() => {
     if (timeLeft <= 0) return
@@ -144,6 +237,33 @@ export default function SalaryCapPreDraft() {
     }, 1000)
     return () => clearInterval(id)
   }, [timeLeft])
+
+  // Save contract lengths
+  const handleSaveContractLengths = async () => {
+    if (!isMyTeam) return
+
+    setSaving(true)
+    setSaveSuccess(false)
+
+    try {
+      for (const [contractId, years] of Object.entries(contractYears)) {
+        await supabase
+          .from('salarycap_contracts')
+          .update({
+            years_total: years,
+            years_remaining: years,
+            updated_at: new Date().toISOString(),
+          })
+          .eq('id', contractId)
+      }
+      setSaveSuccess(true)
+      setTimeout(() => setSaveSuccess(false), 3000)
+    } catch (err) {
+      console.error('Failed to save contract lengths:', err)
+    } finally {
+      setSaving(false)
+    }
+  }
 
   // Show loading state BEFORE any data calculations
   if (loading) {
@@ -215,12 +335,12 @@ export default function SalaryCapPreDraft() {
             {isMyTeam ? 'My Team' : owner.owner_name}
           </h1>
           <div className="text-fg-muted text-[14px] mt-[5px]">
-            {owner.team_name || owner.owner_name} · {settings?.current_season || 2026} Pre-Draft
+            {owner.team_name || owner.owner_name} · {settings?.current_season || 2026} {auctionCompleted ? 'Season' : 'Pre-Draft'}
           </div>
         </div>
 
-        {/* Draft Countdown */}
-        {timeLeft > 0 && (() => {
+        {/* Draft Countdown - only show before auction completes */}
+        {!auctionCompleted && timeLeft > 0 && (() => {
           const totalSecs = Math.floor(timeLeft / 1000)
           const days = Math.floor(totalSecs / 86400)
           const hours = Math.floor((totalSecs % 86400) / 3600)
@@ -256,14 +376,29 @@ export default function SalaryCapPreDraft() {
         <div className="grid grid-cols-[1fr_268px] gap-[26px] items-start max-[900px]:grid-cols-1">
           {/* Main content */}
           <div>
+            {/* Kickoff Countdown */}
+            <KickoffCountdown />
+
             {/* Roster Section */}
             <div className="mt-0">
               <div className="flex justify-between items-baseline pb-[10px] border-b border-hairline-strong mb-[3px]">
                 <div>
-                  <h2 className="font-display font-semibold text-[18px]">Roster</h2>
-                  <div className="text-[11.5px] text-fg-subtle mt-[3px]">Your locked roster heading into the draft.</div>
+                  <h2 className="font-display font-semibold text-[18px]">
+                    Roster
+                    <span className="sm:hidden ml-[8px] font-data text-[11px] font-normal text-fg-subtle">
+                      {rosterCount}/{ROSTER_MAX}
+                    </span>
+                  </h2>
+                  <div className="text-[11.5px] text-fg-subtle mt-[3px] max-sm:hidden">
+                    {auctionCompleted && isMyTeam
+                      ? <>Click the <span className="text-sky-400">dots</span> on newly drafted players to set contract length.</>
+                      : auctionCompleted
+                        ? 'Post-auction roster.'
+                        : 'Your locked roster heading into the draft.'
+                    }
+                  </div>
                 </div>
-                <div className="font-data text-[10.5px] tracking-[0.1em] text-fg-subtle">
+                <div className="hidden sm:block font-data text-[10.5px] tracking-[0.1em] text-fg-subtle">
                   {rosterCount} / {ROSTER_MAX} FILLED
                 </div>
               </div>
@@ -296,56 +431,91 @@ export default function SalaryCapPreDraft() {
                     </div>
 
                     {/* Player rows */}
-                    {posContracts.map(contract => (
-                      <div
-                        key={contract.id}
-                        className="grid grid-cols-[42px_1fr_112px_54px] gap-[13px] items-center py-[12px] border-b border-hairline last:border-none max-[700px]:grid-cols-[38px_1fr] max-[700px]:gap-[11px]"
-                      >
-                        <PlayerAvatar
-                          name={contract.player?.name || 'Unknown'}
-                          position={(contract.player?.position || 'QB') as 'QB' | 'RB' | 'WR' | 'TE'}
-                          sleeperId={contract.player?.sleeper_player_id}
-                          size="md"
-                        />
+                    {posContracts.map(contract => {
+                      // Only mark as "new" if drafted at THIS auction (2026)
+                      const currentYear = settings?.current_season || 2026
+                      const isNewlyDrafted = auctionCompleted &&
+                        (contract as Contract).acquisition_type === 'auction' &&
+                        contract.acquisition_year === currentYear
+                      const isRookie = contract.player?.is_rookie || false
+                      const displayYears = isNewlyDrafted
+                        ? (contractYears[contract.id] || contract.years_remaining)
+                        : (contract.is_franchise_tagged ? 1 : contract.years_remaining)
 
-                        <div>
-                          <button
-                            onClick={() => contract.player?.sleeper_player_id && setSelectedPlayer({
-                              sleeperId: contract.player.sleeper_player_id,
-                              name: contract.player.name,
-                              position: contract.player.position,
-                            })}
-                            className="text-left hover:text-field-400 transition"
-                          >
-                            <span className="text-[14px] font-semibold">
-                              {contract.player?.name || 'Unknown Player'}
-                            </span>
-                            {contract.player?.is_rookie && <RookieBadge />}
-                            {contract.is_franchise_tagged && <TagBadge />}
-                          </button>
-                          <div className="font-data text-[10.5px] text-fg-subtle mt-[2px]">
-                            {contract.player?.nfl_team || 'FA'}
-                            {contract.is_franchise_tagged
-                              ? ' · franchise tag'
-                              : contract.acquisition_year && ` · signed ${contract.acquisition_year}`
-                            }
+                      return (
+                        <div
+                          key={contract.id}
+                          className={`grid grid-cols-[36px_1fr_90px_44px] sm:grid-cols-[42px_1fr_112px_54px] gap-[8px] sm:gap-[13px] items-center py-[10px] sm:py-[12px] border-b border-hairline last:border-none ${
+                            isNewlyDrafted ? 'bg-sky-500/[0.04] mx-[-8px] sm:mx-[-12px] px-[8px] sm:px-[12px] rounded-[9px]' : ''
+                          }`}
+                        >
+                          <div className="w-[36px] h-[36px] sm:w-[42px] sm:h-[42px] flex-shrink-0 rounded-[10px] sm:rounded-[11px] overflow-hidden flex items-center justify-center">
+                            <PlayerAvatar
+                              name={contract.player?.name || 'Unknown'}
+                              position={(contract.player?.position || 'QB') as 'QB' | 'RB' | 'WR' | 'TE'}
+                              sleeperId={contract.player?.sleeper_player_id}
+                              size="md"
+                            />
+                          </div>
+
+                          <div className="min-w-0 overflow-hidden flex flex-col justify-center gap-[2px] sm:gap-0 sm:block">
+                            <button
+                              onClick={() => contract.player?.sleeper_player_id && setSelectedPlayer({
+                                sleeperId: contract.player.sleeper_player_id,
+                                name: contract.player.name,
+                                position: contract.player.position,
+                              })}
+                              className="text-left hover:text-field-400 transition w-full"
+                            >
+                              <div className="text-[12px] sm:text-[14px] font-semibold truncate leading-tight">
+                                {contract.player?.name || 'Unknown Player'}
+                                {isRookie && <RookieBadge />}
+                                {contract.is_franchise_tagged && <TagBadge />}
+                                {isNewlyDrafted && (
+                                  <span className="hidden sm:inline ml-[6px] px-[5px] py-[1px] text-[9px] font-bold bg-sky-500/20 text-sky-400 rounded-[4px] uppercase tracking-[0.05em]">
+                                    New
+                                  </span>
+                                )}
+                              </div>
+                            </button>
+                            <div className="font-data text-[9px] sm:text-[10.5px] text-fg-subtle truncate leading-tight">
+                              <span>{contract.player?.nfl_team || 'FA'}</span>
+                              <span className="hidden sm:inline">
+                                {contract.is_franchise_tagged
+                                  ? ' · franchise tag'
+                                  : isNewlyDrafted
+                                    ? ' · drafted 2026'
+                                    : contract.acquisition_year && ` · signed ${contract.acquisition_year}`
+                                }
+                              </span>
+                            </div>
+                          </div>
+
+                          {/* Interactive dots for auction-drafted players, regular dots for others */}
+                          {isNewlyDrafted && isMyTeam ? (
+                            <SelectableDots
+                              years={displayYears}
+                              isRookie={isRookie}
+                              onChange={(years) => setContractYears(prev => ({ ...prev, [contract.id]: years }))}
+                            />
+                          ) : (
+                            <Dots years={displayYears} isTag={contract.is_franchise_tagged} />
+                          )}
+
+                          <div className={`text-right font-data font-bold text-[14px] sm:text-[17px] tabular-nums flex-shrink-0 ${
+                            contract.is_franchise_tagged ? 'text-gold-500' : isNewlyDrafted ? 'text-sky-400' : 'text-fg'
+                          }`}>
+                            ${contract.effectiveSalary}
                           </div>
                         </div>
-
-                        {/* Franchise tags are 1-year deals */}
-                        <Dots years={contract.is_franchise_tagged ? 1 : contract.years_remaining} isTag={contract.is_franchise_tagged} />
-
-                        <div className={`text-right font-data font-bold text-[17px] tabular-nums ${contract.is_franchise_tagged ? 'text-gold-500' : 'text-fg'}`}>
-                          ${contract.effectiveSalary}
-                        </div>
-                      </div>
-                    ))}
+                      )
+                    })}
                   </div>
                 )
               })}
 
-              {/* Empty roster slots */}
-              {emptySlots > 0 && (
+              {/* Empty roster slots - only show before auction completes */}
+              {!auctionCompleted && emptySlots > 0 && (
                 <div className="mt-[20px]">
                   <div className="flex items-center gap-[10px] py-[8px] border-b border-hairline">
                     <span className="font-data text-[10px] font-bold tracking-[0.14em] uppercase text-fg-subtle">
@@ -357,6 +527,23 @@ export default function SalaryCapPreDraft() {
                   {Array.from({ length: emptySlots }).map((_, i) => (
                     <EmptySlot key={i} />
                   ))}
+                </div>
+              )}
+
+              {/* Save button for contract lengths - only show after auction for owner */}
+              {auctionCompleted && isMyTeam && Object.keys(contractYears).length > 0 && (
+                <div className="mt-[20px] flex items-center justify-between">
+                  <div className="text-[12px] text-fg-subtle">
+                    {Object.keys(contractYears).length} newly drafted players
+                    {saveSuccess && <span className="ml-2 text-field-500">Saved!</span>}
+                  </div>
+                  <button
+                    onClick={handleSaveContractLengths}
+                    disabled={saving}
+                    className="px-6 py-3 bg-field-500 text-[#04150c] font-bold text-[14px] rounded-[10px] hover:bg-field-600 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+                  >
+                    {saving ? 'Saving...' : 'Save Contract Lengths'}
+                  </button>
                 </div>
               )}
             </div>
