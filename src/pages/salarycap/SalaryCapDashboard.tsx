@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import SalaryCapLayout from '../../components/salarycap/SalaryCapLayout'
 import { useSalaryCapSettings, useSalaryCapAllTeams } from '../../hooks/useSalaryCap'
 import { CapLedgerBar, CapLedgerLegend, Ticker } from '../../components/ui'
-import { BASE_CAP, ROSTER_MAX, money } from '../../lib/cap'
+import { BASE_CAP, ROSTER_MAX, money, displayOwnerName } from '../../lib/cap'
 import type { CapSummary } from '../../lib/salarycap-types'
 
 // 2025 Final Standings order
@@ -123,7 +123,7 @@ export default function SalaryCapDashboard() {
 
                     {/* Owner Name */}
                     <div className="font-semibold text-fg truncate">
-                      {team.owner.owner_name}
+                      {displayOwnerName(team.owner.owner_name)}
                     </div>
 
                     {/* Cap Ledger Bar */}

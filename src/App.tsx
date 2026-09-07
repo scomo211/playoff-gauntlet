@@ -31,6 +31,7 @@ import SalaryCapOffseason from './pages/salarycap/SalaryCapOffseason'
 import Auction from './pages/salarycap/Auction'
 import AdminSalaryCap from './pages/admin/salarycap/AdminSalaryCap'
 import AdminAuction from './pages/admin/salarycap/AdminAuction'
+import SleeperExport from './pages/admin/salarycap/SleeperExport'
 
 function PublicRoute({ children }: { children: React.ReactNode }) {
   const { user, loading } = useAuth()
@@ -201,6 +202,14 @@ function App() {
         element={
           <ProtectedRoute>
             <AdminAuction />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/admin/salarycap/sleeper-export"
+        element={
+          <ProtectedRoute>
+            <SleeperExport />
           </ProtectedRoute>
         }
       />

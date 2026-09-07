@@ -120,3 +120,10 @@ export function money(n: number, signed = false): string {
   if (n < 0) return `−${body}`;
   return signed ? `+${body}` : body;
 }
+
+/** Display name for owners - combines Corey & Rob's names */
+export function displayOwnerName(name: string | null | undefined): string {
+  if (!name) return 'Unknown';
+  if (name === 'Corey Whitehead' || name === 'Rob Green') return 'Corey & Rob';
+  return name;
+}

@@ -72,14 +72,14 @@ export default function SalaryCapLayout({ children }: SalaryCapLayoutProps) {
             <div className="flex items-center gap-[10px]">
               <Link
                 to="/dashboard"
-                className="px-[12px] py-[7px] rounded-[8px] text-[13px] font-semibold text-[#60a5fa] hover:bg-[#60a5fa]/10 transition"
+                className="hidden sm:block px-[12px] py-[7px] rounded-[8px] text-[13px] font-semibold text-[#60a5fa] hover:bg-[#60a5fa]/10 transition"
               >
                 Playoff Gauntlet
               </Link>
               {isAdmin && (
                 <Link
                   to="/admin/salarycap"
-                  className="px-[12px] py-[7px] rounded-[8px] text-[13px] font-semibold text-gold-500 hover:bg-gold-500/10 transition"
+                  className="hidden sm:block px-[12px] py-[7px] rounded-[8px] text-[13px] font-semibold text-gold-500 hover:bg-gold-500/10 transition"
                 >
                   Admin
                 </Link>
