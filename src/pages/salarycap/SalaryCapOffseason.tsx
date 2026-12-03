@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import { useParams } from 'react-router-dom'
 import SalaryCapLayout from '../../components/salarycap/SalaryCapLayout'
 import SalaryCapPreDraft from './SalaryCapPreDraft'
+import SalaryCapInSeason from './SalaryCapInSeason'
 import KickoffCountdown from '../../components/salarycap/KickoffCountdown'
 import { CapLedgerBar, PlayerAvatar, RookieBadge } from '../../components/ui'
 import {
@@ -11,6 +12,7 @@ import {
   useSalaryCapSettings,
 } from '../../hooks/useSalaryCap'
 import { supabase } from '../../lib/supabase'
+import { getLeaguePhase, getPhaseConfig } from '../../lib/leaguePhases'
 
 // Constants
 const BASE_CAP = 400
@@ -305,9 +307,13 @@ export default function SalaryCapOffseason() {
     setPickupDecisions(initialPickupDecisions)
   }, [faPickups])
 
-  // If offseason is finalized, show pre-draft/post-draft view (handles both)
+  // Route based on league phase
   // This must come AFTER all hooks to satisfy React's rules of hooks
-  if (settings?.offseason_finalized) {
+  const phaseView = getPhaseConfig(getLeaguePhase(settings))?.view
+  if (phaseView === 'in_season') {
+    return <SalaryCapInSeason />
+  }
+  if (phaseView === 'draft') {
     return <SalaryCapPreDraft />
   }
 

@@ -12,6 +12,7 @@ import {
 } from '../../hooks/useSalaryCap'
 import { supabase } from '../../lib/supabase'
 import { ROSTER_MAX, BASE_CAP, money } from '../../lib/cap'
+import { getLeaguePhase, getPhaseRules } from '../../lib/leaguePhases'
 
 // Draft date: Sunday, August 23rd, 2026 at 8:00 PM ET
 const DRAFT_DATE = new Date('2026-08-23T20:00:00-04:00')
@@ -173,6 +174,7 @@ export default function SalaryCapPreDraft() {
   // Determine which owner to show
   const targetOwnerId = routeOwnerId || myOwnerId
   const isMyTeam = targetOwnerId === myOwnerId
+  const canEditLengths = isMyTeam && getPhaseRules(getLeaguePhase(settings)).editContractLengths
 
   // Fetch team data
   const { owner, contracts, deadCap, loading: teamLoading, error } = useSalaryCapTeam(targetOwnerId)
@@ -194,6 +196,7 @@ export default function SalaryCapPreDraft() {
   const [contractYears, setContractYears] = useState<Record<string, number>>({})
   const [saving, setSaving] = useState(false)
   const [saveSuccess, setSaveSuccess] = useState(false)
+  const [saveError, setSaveError] = useState<string | null>(null)
 
   // Check if auction is completed
   useEffect(() => {
@@ -240,14 +243,15 @@ export default function SalaryCapPreDraft() {
 
   // Save contract lengths
   const handleSaveContractLengths = async () => {
-    if (!isMyTeam) return
+    if (!canEditLengths) return
 
     setSaving(true)
     setSaveSuccess(false)
+    setSaveError(null)
 
     try {
       for (const [contractId, years] of Object.entries(contractYears)) {
-        await supabase
+        const { error: updateError } = await supabase
           .from('salarycap_contracts')
           .update({
             years_total: years,
@@ -255,11 +259,13 @@ export default function SalaryCapPreDraft() {
             updated_at: new Date().toISOString(),
           })
           .eq('id', contractId)
+        if (updateError) throw new Error(updateError.message)
       }
       setSaveSuccess(true)
       setTimeout(() => setSaveSuccess(false), 3000)
     } catch (err) {
       console.error('Failed to save contract lengths:', err)
+      setSaveError(err instanceof Error ? err.message : 'Save failed')
     } finally {
       setSaving(false)
     }
@@ -390,7 +396,7 @@ export default function SalaryCapPreDraft() {
                     </span>
                   </h2>
                   <div className="text-[11.5px] text-fg-subtle mt-[3px] max-sm:hidden">
-                    {auctionCompleted && isMyTeam
+                    {auctionCompleted && canEditLengths
                       ? <>Click the <span className="text-sky-400">dots</span> on newly drafted players to set contract length.</>
                       : auctionCompleted
                         ? 'Post-auction roster.'
@@ -492,7 +498,7 @@ export default function SalaryCapPreDraft() {
                           </div>
 
                           {/* Interactive dots for auction-drafted players, regular dots for others */}
-                          {isNewlyDrafted && isMyTeam ? (
+                          {isNewlyDrafted && canEditLengths ? (
                             <SelectableDots
                               years={displayYears}
                               isRookie={isRookie}
@@ -531,11 +537,12 @@ export default function SalaryCapPreDraft() {
               )}
 
               {/* Save button for contract lengths - only show after auction for owner */}
-              {auctionCompleted && isMyTeam && Object.keys(contractYears).length > 0 && (
+              {auctionCompleted && canEditLengths && Object.keys(contractYears).length > 0 && (
                 <div className="mt-[20px] flex items-center justify-between">
                   <div className="text-[12px] text-fg-subtle">
                     {Object.keys(contractYears).length} newly drafted players
                     {saveSuccess && <span className="ml-2 text-field-500">Saved!</span>}
+                    {saveError && <span className="ml-2 text-red-400">Not saved: {saveError}</span>}
                   </div>
                   <button
                     onClick={handleSaveContractLengths}
