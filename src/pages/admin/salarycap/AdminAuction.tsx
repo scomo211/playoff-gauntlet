@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { supabase } from '../../../lib/supabase'
+import { authJsonHeaders } from '../../../lib/authHeaders'
 import { useAuctionBots } from '../../../hooks/useAuctionBots'
 
 interface Auction {
@@ -166,7 +167,7 @@ export default function AdminAuction() {
     try {
       const response = await fetch('/api/auction-start', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: await authJsonHeaders(),
         body: JSON.stringify({ nomination_order: nominationOrder }),
       })
       const result = await response.json()
@@ -261,7 +262,7 @@ export default function AdminAuction() {
 
       const response = await fetch('/api/auction-start-test', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: await authJsonHeaders(),
         body: JSON.stringify({
           human_owner_ids: humanIds,
           all_owner_ids: allOwnerIds,
@@ -300,7 +301,7 @@ export default function AdminAuction() {
     try {
       const response = await fetch('/api/auction-reset', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: await authJsonHeaders(),
         body: JSON.stringify({
           auction_id: auction.id,
           force: !auction.is_test,
@@ -356,7 +357,7 @@ export default function AdminAuction() {
     try {
       const response = await fetch('/api/auction-close', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: await authJsonHeaders(),
         body: JSON.stringify({
           auction_item_id: currentItem.id,
           force_close: true,
@@ -414,7 +415,7 @@ export default function AdminAuction() {
     try {
       const response = await fetch('/api/auction-manual-assign', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: await authJsonHeaders(),
         body: JSON.stringify({
           player_id: manualPlayerId,
           owner_id: manualOwnerId,

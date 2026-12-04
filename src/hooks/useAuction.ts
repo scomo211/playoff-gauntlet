@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback, useMemo } from 'react'
 import { supabase } from '../lib/supabase'
+import { authJsonHeaders } from '../lib/authHeaders'
 import { useIsSalaryCapOwner } from './useSalaryCap'
 import { useAllOwnersRosters } from './useOwnerRoster'
 import type {
@@ -277,7 +278,7 @@ export function useAuction() {
   const nominate = async (playerId: string, openingBid: number) => {
     const response = await fetch('/api/auction-nominate', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: await authJsonHeaders(),
       body: JSON.stringify({
         player_id: playerId,
         opening_bid: openingBid,
@@ -292,7 +293,7 @@ export function useAuction() {
 
     const response = await fetch('/api/auction-bid', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: await authJsonHeaders(),
       body: JSON.stringify({
         auction_item_id: currentItem.id,
         amount,
@@ -307,7 +308,7 @@ export function useAuction() {
 
     const response = await fetch('/api/auction-close', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: await authJsonHeaders(),
       body: JSON.stringify({
         auction_item_id: currentItem.id,
         force_close: forceClose,

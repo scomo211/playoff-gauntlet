@@ -1,5 +1,6 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
 import { createClient } from '@supabase/supabase-js'
+import { requireAdmin, requireLeagueMember } from './_lib/adminAuth.js'
 
 const ROSTER_SIZE = 24
 const SPEED_UP_THRESHOLD = 50 // After 50 nominations, speed up
@@ -25,6 +26,13 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     if (!auction_item_id) {
       return res.status(400).json({ error: 'Missing required field: auction_item_id' })
     }
+
+    // Force-close is admin-only. A normal close (timer already expired, checked below)
+    // may be triggered by any signed-in league member's client.
+    const denied = force_close
+      ? await requireAdmin(supabase, req)
+      : await requireLeagueMember(supabase, req)
+    if (denied) return res.status(denied.status).json({ error: denied.error })
 
     // Get the auction item
     const { data: auctionItem, error: itemError } = await supabase

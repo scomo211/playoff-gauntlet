@@ -1,5 +1,6 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
 import { createClient } from '@supabase/supabase-js'
+import { requireOwnerOrAdmin } from './_lib/adminAuth.js'
 
 const ROSTER_SIZE = 24
 const SALARY_CAP = 400
@@ -25,6 +26,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     if (!auction_item_id || !amount || !owner_id) {
       return res.status(400).json({ error: 'Missing required fields: auction_item_id, amount, owner_id' })
     }
+
+    // Caller must be signed in as this owner (or be an admin)
+    const denied = await requireOwnerOrAdmin(supabase, req, owner_id)
+    if (denied) return res.status(denied.status).json({ error: denied.error })
 
     // Get the auction item with auction info
     const { data: auctionItem, error: itemError } = await supabase
