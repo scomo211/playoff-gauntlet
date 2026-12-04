@@ -27,10 +27,6 @@
     {
       "path": "/api/update-scores",
       "schedule": "* * * * *"
-    },
-    {
-      "path": "/api/sleeper-sync-cron",
-      "schedule": "0 10 * * 4"
     }
   ]
 }
