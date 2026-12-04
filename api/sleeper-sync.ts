@@ -390,6 +390,10 @@ async function syncWeek(week: number, season: number): Promise<{
 
 // API handler
 export default async function handler(req: VercelRequest, res: VercelResponse) {
+  // Disabled until the sync is rebuilt: it treats waiver moves as trades,
+  // charges dead cap for the current season, and deletes contracts.
+  return res.status(503).json({ error: 'Sleeper sync is disabled until it is rebuilt' })
+
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method not allowed' })
   }

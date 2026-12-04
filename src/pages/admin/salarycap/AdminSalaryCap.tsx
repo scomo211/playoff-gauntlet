@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import AdminLayout from '../../../components/AdminLayout'
 import { supabase } from '../../../lib/supabase'
-import { LEAGUE_PHASES, getPhaseConfig } from '../../../lib/leaguePhases'
+import { LEAGUE_PHASES, getPhaseConfig, getPhaseRules } from '../../../lib/leaguePhases'
 import type { LeaguePhase } from '../../../types/salarycap'
 
 const PHASE_COLORS: Record<LeaguePhase, string> = {
@@ -510,7 +510,7 @@ export default function AdminSalaryCap() {
         </div>
 
         {/* Sleeper Roster Sync (In-Season) */}
-        {currentPhase === 'in_season' && (
+        {getPhaseRules(currentPhase as LeaguePhase).sleeperSync && (
           <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-6">
             <div className="flex items-start justify-between gap-4">
               <div>

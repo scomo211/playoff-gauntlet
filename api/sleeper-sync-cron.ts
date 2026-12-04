@@ -52,6 +52,11 @@ function getCurrentNFLWeek(): number {
 }
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
+  // Disabled until the sync is rebuilt: it treats waiver moves as trades,
+  // charges dead cap for the current season, deletes contracts, and accepts
+  // unauthenticated POSTs.
+  return res.status(503).json({ error: 'Sleeper sync is disabled until it is rebuilt' })
+
   // Verify this is a cron job or authorized request
   const authHeader = req.headers.authorization
   if (authHeader !== `Bearer ${process.env.CRON_SECRET}` && req.method !== 'POST') {
