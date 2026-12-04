@@ -60,8 +60,7 @@ export const LEAGUE_PHASES: PhaseConfig[] = [
     label: 'In-Season',
     description: 'Contracts locked, rosters managed in Sleeper',
     view: 'in_season',
-    // sleeperSync stays off until the sync is rebuilt (api/sleeper-sync*.ts return 503)
-    rules: { offseasonDecisions: false, editContractLengths: false, sleeperSync: false },
+    rules: { offseasonDecisions: false, editContractLengths: false, sleeperSync: true },
   },
 ]
 

@@ -13,6 +13,7 @@ export type AcquisitionType =
   | 'fa_extension'
   | 'franchise_tag'
   | 'waiver'
+  | 'free_agent' // in-season Sleeper pickup: $0, 0 years
 
 export type TransactionType =
   | 'sign'
@@ -108,6 +109,21 @@ export interface SalaryCapRoster {
   // Joined
   player?: SalaryCapPlayer
   owner?: SalaryCapOwner
+}
+
+/** Dead cap from an in-season drop. Counts only from first_season (never the season it was dropped). */
+export interface SalaryCapDeferredDeadCap {
+  id: string
+  owner_id: string
+  player_id: string | null
+  player_name: string
+  amount_per_year: number
+  first_season: number
+  last_season: number
+  original_salary: number
+  dropped_season: number
+  dropped_week: number | null
+  created_at: string
 }
 
 export interface SalaryCapDeadCap {
