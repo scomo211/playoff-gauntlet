@@ -1,5 +1,6 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
 import { createClient } from '@supabase/supabase-js'
+import { requireAdmin } from './_lib/adminAuth.js'
 
 const SALARY_CAP = 200
 
@@ -17,6 +18,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
 
   const supabase = createClient(supabaseUrl, supabaseKey)
+
+  // Admin-only: commissioner tools in the admin auction page
+  const denied = await requireAdmin(supabase, req)
+  if (denied) return res.status(denied.status).json({ error: denied.error })
 
   try {
     const { player_id, owner_id, salary, auction_id } = req.body

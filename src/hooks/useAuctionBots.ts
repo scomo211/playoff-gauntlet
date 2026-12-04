@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, useCallback } from 'react'
+import { authJsonHeaders } from '../lib/authHeaders'
 
 interface BotTickResult {
   success: boolean
@@ -36,7 +37,7 @@ export function useAuctionBots({ auctionId, isTest, isActive, enabled }: UseAuct
     try {
       const response = await fetch('/api/auction-bot-tick', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: await authJsonHeaders(),
         body: JSON.stringify({ auction_id: auctionId }),
       })
 
