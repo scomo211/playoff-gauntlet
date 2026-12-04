@@ -24,6 +24,13 @@ export type TransactionType =
 
 export type ImportStatus = 'pending' | 'matched' | 'unmatched' | 'imported' | 'skipped'
 
+export type LeaguePhase =
+  | 'offseason'    // Roster decisions (keep/cut/tag)
+  | 'pre_draft'    // Rosters locked, waiting for auction
+  | 'auction'      // Live auction in progress
+  | 'post_draft'   // Contract lengths being set
+  | 'in_season'    // Season active, rosters managed in Sleeper
+
 // ============================================
 // Database Types
 // ============================================
@@ -41,6 +48,7 @@ export interface SalaryCapSettings {
   current_season: number
   roster_size: number
   offseason_finalized: boolean
+  league_phase: LeaguePhase
   updated_at: string
 }
 

@@ -1,0 +1,6626 @@
+[
+  {
+    "id": "0bad1c9c-6a37-4767-b4a3-f742f494fd37",
+    "player_id": "357da34f-7231-4a80-928a-4ecbedc64b3a",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 86,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-05T15:17:05.775+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 35,
+    "player": {
+      "name": "A.J. Brown"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "4b1aa465-21f5-4670-b3a6-190c87b92087",
+    "player_id": "9d3b5f34-261c-4394-a18b-b11c34a32a72",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 85,
+    "years_total": 2,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-05T15:17:06.015+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 34,
+    "player": {
+      "name": "Jeremiyah Love"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "c15f5530-bb01-4528-8b7c-412607fef470",
+    "player_id": "95e60a15-8a1e-4399-b5e0-24ba67fd9567",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 18,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-05T15:17:06.425+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 8,
+    "player": {
+      "name": "Rachaad White"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "8f95c3e7-9ba1-4328-b78c-f087cf0645a8",
+    "player_id": "37b8b42e-646b-45d2-af9a-0d720260f9ca",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 4,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T02:30:11.015+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Eli Stowers"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "6638099f-0989-49a2-9866-234b26da6d7a",
+    "player_id": "b3b48887-131f-4d95-a57f-2d2e818216e8",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 10,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T03:20:41.598+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "De'Zhaun Stribling"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "b4452139-5d29-4eef-92d9-57cdce501a22",
+    "player_id": "a95cd03d-ba4b-4e8c-b8d3-d92db810b36b",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 5,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "Jaxson Dart"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "173c6458-afbd-47b5-bde3-b690c21388b0",
+    "player_id": "4e51b88c-2c63-48e9-9d7c-aa6ca2a6120a",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 5,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "Jalen Milroe"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "0bcf18b9-da77-4362-b689-ba6f88e6c964",
+    "player_id": "88b84339-2625-4b23-824a-fcc37167591b",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 3,
+    "years_total": 5,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2022,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Isaiah Likely"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "85c97311-113b-4d49-8471-01942618d9ca",
+    "player_id": "c2730d02-c85b-4e7e-912f-b3a2ae5483a6",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 1,
+    "years_total": 2,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Brenton Strange"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "1c78b437-ca99-40d4-8aa2-e7c36191e29b",
+    "player_id": "1e5253df-8c5e-4bf0-a091-c3b004f33406",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Isaac Guerendo"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "77f6257f-36bc-47d5-a6a4-4f304540fd36",
+    "player_id": "e36a4c75-c325-480f-a074-cc6866975055",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 50,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 20,
+    "player": {
+      "name": "TreVeyon Henderson"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "5f6c1071-ffbd-4041-a927-11d1a5f3b28f",
+    "player_id": "d295d80e-8a9f-4111-a857-ecb5e22d0798",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 77,
+    "years_total": 2,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Jonathan Taylor"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "d84f9c40-9a16-4030-85ce-d9bf8730c071",
+    "player_id": "a942b118-ea47-4afb-b2c1-197841e20043",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 55,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 22,
+    "player": {
+      "name": "Marvin Harrison"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "3cb9bd92-066e-4cc6-93cd-df37bc8dda9d",
+    "player_id": "69592b81-0b44-4faf-9aa4-bdf851059439",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 15,
+    "years_total": 5,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2022,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "George Pickens"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "1a26d7b7-4aca-41b4-b7ec-3a3ae00863d4",
+    "player_id": "14e3e610-20b9-435d-9273-fef659633c95",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 8,
+    "years_total": 5,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2022,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Wan'Dale Robinson"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "2469c18a-37a5-4e11-af61-eb8984bf4cb3",
+    "player_id": "a9c2e5e5-c0ff-47ac-bbdd-56654963e5d8",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 35,
+    "years_total": 2,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Jameson Williams"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "923eb46c-ddca-4fa4-9225-22ac82b4de29",
+    "player_id": "5df295bf-d21d-4fba-b223-3fea04f964da",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 7,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Marvin Mims"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "2803e97e-8ef4-473e-92b9-931965d28371",
+    "player_id": "73ba5947-c319-4577-bae7-80339c86a5ad",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 5,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Kyle Williams"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "ef1d69e5-b79c-4dd9-bf66-06d2d6f11f13",
+    "player_id": "81f22c0d-7452-491a-a6ad-a966ea8c126b",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 3,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Devin Neal"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "ccf9070d-a976-45df-8899-bdfed43f9517",
+    "player_id": "68e3018b-7b7d-450d-9f55-7ce7e7175515",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 2,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Kayshon Boutte"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "e36b52dc-d0e7-4c8f-a643-301ad2013baf",
+    "player_id": "f7d18482-8fcb-4941-a8a0-4d62208e013a",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Devontez Walker"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "cc069df0-2e91-4931-9b4f-85373a50fcf3",
+    "player_id": "ab354403-263c-4718-a4d8-b81b49d6b5db",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Shedeur Sanders"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "e7140f16-5a61-4251-93e9-384dd5dee698",
+    "player_id": "428b77eb-beb8-4407-b712-ec7ddcc27fe5",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 37,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 45,
+    "player": {
+      "name": "Matthew Golden"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "366f8110-394c-46a2-9f24-836ce6174cc3",
+    "player_id": "94306e3b-fdb4-4a5f-9990-aa64777ff00b",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 30,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 24,
+    "player": {
+      "name": "Caleb Williams"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "d0995fad-fb0e-4215-80e9-3e24397f017b",
+    "player_id": "68942869-5488-4082-9975-91a3757be30b",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 17,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 7,
+    "player": {
+      "name": "Zay Flowers"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "4285602f-d740-4fc6-a2a1-6b6a61b0da1c",
+    "player_id": "8f22aa83-26c8-4207-96e0-8eb29b80f7f6",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 12,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 15,
+    "player": {
+      "name": "Colston Loveland"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "e8ef907c-19e7-4233-bccd-18e44788ebba",
+    "player_id": "1d49a312-6b0a-45c3-ae04-2e633613eec9",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 11,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 5,
+    "player": {
+      "name": "Tank Dell"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "158eeb7d-25d4-4226-ae73-bfa2f3a03b48",
+    "player_id": "3a24d876-019f-4416-be73-55a28478660a",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 7,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 9,
+    "player": {
+      "name": "Woody Marks"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "f45c0be5-1994-42d6-abcc-33040fde33e3",
+    "player_id": "9280a10d-84d9-4464-967a-0bf867173df7",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 8,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 10,
+    "player": {
+      "name": "Cam Skattebo"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "0a5a6b64-1814-457a-bd1c-63590fbab569",
+    "player_id": "16cf12e5-f2c3-4621-a3ec-37f4f27913ce",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 6,
+    "years_total": 2,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Tucker Kraft"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "a0be0d37-e169-4a77-b3c8-196e90a06e5e",
+    "player_id": "ce3d3d8c-6558-4a51-baee-247050617d89",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 5,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Jordan Love"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "f626173a-b1c3-4099-9f6e-2f7e392391dd",
+    "player_id": "6c989606-3f5f-4000-9f49-90bae78d5eeb",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 19,
+    "years_total": 5,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2022,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Garrett Wilson"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "6494377f-afba-4059-a188-c33bd2e74cab",
+    "player_id": "b046c751-412a-4d0a-8243-3f2371f51b57",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 14,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "Tyler Warren"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "7a8a395e-32f1-46f8-b07c-375dc51980a7",
+    "player_id": "e56761b4-7ad3-4b70-b828-c06a7b02f3f5",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 42,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 17,
+    "player": {
+      "name": "Jahmyr Gibbs"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "1ecafbfc-a620-42b6-9004-4498e80c9f06",
+    "player_id": "57aa547b-5ec5-4d88-af4b-5d978348e36d",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 10,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 12,
+    "player": {
+      "name": "Luther Burden"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "18187bcf-0199-4a31-9b1f-b8c268e0ac1e",
+    "player_id": "09263ed3-22df-419c-87d6-2f20bffb1609",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 32,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 13,
+    "player": {
+      "name": "Jaxon Smith-Njigba"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "c75bd23c-465a-4bcd-9708-cb73eec6f7c4",
+    "player_id": "b69b3e50-8dae-4306-97c4-6e51d4ad677a",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 30,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 12,
+    "player": {
+      "name": "Travis Hunter"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "959b8d08-5ea3-483c-b59b-65391f8870c0",
+    "player_id": "e2175dc7-4b7b-4ada-8e13-0380ae89fdae",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 24,
+    "years_total": 2,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Jalen Hurts"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "382ff07e-5f54-4bb8-9359-a265489b053e",
+    "player_id": "278958bc-97b9-430e-b266-2157811569ec",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 24,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 10,
+    "player": {
+      "name": "Quinshon Judkins"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "fb7423c2-cb06-4163-9000-555e336b064e",
+    "player_id": "1a6fa6d7-e666-4618-9f15-544c229c6bbd",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 2,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Jack Bech"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "731d6385-9990-4b59-87e6-87285f6868d9",
+    "player_id": "91d692b4-87fd-4867-96d9-dd70fa3017d8",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 41,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 33,
+    "player": {
+      "name": "Rome Odunze"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "2699929d-ff80-487b-aa98-cf5e36b2ddb5",
+    "player_id": "af62f346-265c-4364-a2c2-f92942abd6c3",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 8,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Jayden Reed"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "04711916-0719-418f-a1f1-064028ff7b05",
+    "player_id": "09337a5f-b4e9-41ea-a120-282178238b55",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 3,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Chris Rodriguez"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "48e48012-7dca-4680-ae49-e43758981a4c",
+    "player_id": "82a46ecd-979a-4505-b77f-e5118386b010",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 2,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Jaylin Lane"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "f682f7ae-8794-4689-875c-4d35f21541ad",
+    "player_id": "f133ebe7-cd05-485a-ac0a-3443f5bb11ee",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 9,
+    "years_total": 5,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2022,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Brian Robinson"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "b0590db6-4852-43ed-aca4-557bb98eab94",
+    "player_id": "3206c2cd-3b17-4961-9e9c-731430206ce5",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 3,
+    "years_total": 5,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2022,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Trey McBride"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "90fa6e99-3fee-4355-9909-d9342855b587",
+    "player_id": "6645d583-ee68-45b8-bf64-2915fb70ce31",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 2,
+    "years_total": 5,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2022,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Danny Gray"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "52e527e5-e671-4f9d-8506-6615d78af5af",
+    "player_id": "6fec8bde-daee-4e5d-a32c-3a211f4cc531",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 2,
+    "years_total": 3,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Justin Fields"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "7481048b-09bc-4075-ae58-4dd8bf8fb6be",
+    "player_id": "954622bc-5696-4ba2-941b-a01bd57a4241",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "LeQuint Allen"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "2c503773-78f8-44e7-9868-3fdfbaac0648",
+    "player_id": "b28a1256-dc9c-4918-b117-3932cfb9e0ba",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Kalel Mullings"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "7358d3db-00a3-40b8-bf49-654ad257a200",
+    "player_id": "c667a541-a0f8-441e-b7b8-ccaeab872704",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Phil Mafah"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "8d947c19-eb87-4fc2-a11d-86ef74068772",
+    "player_id": "1062911c-3b4e-4090-8f75-ff4151c50566",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 49,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 20,
+    "player": {
+      "name": "Omarion Hampton"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "fb74c672-8a5e-4d29-baff-f48bb9233a13",
+    "player_id": "557355e8-57e1-42c0-aa33-499dc9b80559",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 16,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 20,
+    "player": {
+      "name": "Cam Ward"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "7f88abdc-8876-4e1b-a58f-431eb48f20b4",
+    "player_id": "6092f51c-66f7-43fa-9fed-37b1d566f3b2",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 5,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Michael Wilson"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "1cc3b84d-712f-40fb-a5ae-34adacb44412",
+    "player_id": "4e448361-e909-4acb-96fa-cd0cb372bd1c",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 3,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.412122+00:00",
+    "updated_at": "2026-09-10T05:03:26.412122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Elic Ayomanor"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "7de69fe3-d3be-4a7a-9e53-860cb96c54f9",
+    "player_id": "a21cafcc-b985-473d-b037-b9cdff06a99f",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 51,
+    "years_total": 2,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Chase Brown"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "9754545f-d9e0-45c6-a952-19e0fb91b5b2",
+    "player_id": "0daecd68-f5c4-4928-a411-b10e4dae9733",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 1,
+    "years_total": 2,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Chig Okonkwo"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "4517e572-7c7a-4072-bb6a-911b7b71a669",
+    "player_id": "8381eea1-3da2-448e-8e7d-9d1e6bc9c62c",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 12,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 5,
+    "player": {
+      "name": "C.J. Stroud"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "527748ef-43ce-496a-a6cc-7ba76d80dbda",
+    "player_id": "4f11693d-9493-46f8-a5d9-b045ef46be6d",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 3,
+    "years_total": 3,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Cade Otton"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "faedd6d8-d547-48f4-ba21-16ade6a48618",
+    "player_id": "89f5b2a4-92ec-4b58-8401-f19212178c7d",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 1,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Christian Watson"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "9ac97d1b-4809-4966-9dca-9c3a70a929be",
+    "player_id": "9f538bd8-153d-46aa-b023-5b0e57272587",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Oronde Gadsden"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "553b5a64-b13b-4ecc-9555-9803125967c0",
+    "player_id": "b86e5a71-02f0-4952-a4f4-4effbde61963",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 20,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 16,
+    "player": {
+      "name": "Brock Bowers"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "f2a4e0eb-7850-4220-85f7-32f8bd441ad4",
+    "player_id": "cdf3c3db-543e-4b10-a8dc-4f0965834643",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 18,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 15,
+    "player": {
+      "name": "Ladd McConkey"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "1a8ee390-d27d-4a27-92ce-aea962d61688",
+    "player_id": "9ef0156d-09fc-4659-9826-538df684c9e3",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 7,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "Adonai Mitchell"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "820d89ac-d51b-40c2-9692-8aaa18cb2807",
+    "player_id": "3118375d-79be-469a-ad43-1a3bdeff58bd",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 7,
+    "years_total": 3,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Brock Purdy"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "92f1615f-346c-4c47-871f-805bab5922ba",
+    "player_id": "0ea86669-dfa2-4c5e-817f-291cebc72b06",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 3,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Theo Johnson"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "d2ad6e8d-e5c6-42af-ab1e-36f30b367417",
+    "player_id": "6357362d-1098-4f0c-83ff-5d9f9550d4c2",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 3,
+    "years_total": 5,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2022,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Isiah Pacheco"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "be47dd9e-6f97-4c03-a1ef-f0afc0a95bf8",
+    "player_id": "598f2a13-d213-4167-bc20-593e0a628f43",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 2,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Sean Tucker"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "dc457868-651f-4be5-a114-411faa781d8a",
+    "player_id": "5a5d4eda-0366-4663-9a87-222658959568",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 33,
+    "years_total": 3,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Jayden Daniels"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "e028b2c6-6cc9-4612-8235-cb5c000fb069",
+    "player_id": "5a3c7346-2ce6-4892-8ff5-e17c808221d4",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 13,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "Bhayshul Tuten"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "129d1e2b-8b45-40aa-88ed-22695b24c173",
+    "player_id": "42bd7c1a-c354-4b8b-9595-c670275e986c",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 10,
+    "years_total": 2,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Michael Pittman"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "b3a0f1a2-5ef8-4212-b972-f8364aee18fe",
+    "player_id": "dcf3d6ce-47a4-4178-abcd-5d1ff62eff57",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 10,
+    "years_total": 3,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Bucky Irving"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "9ccfc7e8-c158-4efc-bac3-a794f21a2c9c",
+    "player_id": "f69f7ddc-dd32-4f20-acfb-60aeb8e19dee",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 9,
+    "years_total": 2,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Pat Bryant"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "5d03a5c0-97c7-4ac6-8466-15ef674eaa06",
+    "player_id": "0eddbc06-a15a-4c2e-af30-3455cb48208c",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 7,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Keaton Mitchell"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "be624931-bb20-4453-9fee-a1fa1dcf8b42",
+    "player_id": "0a787db7-7b81-4b71-8c70-1db8b37027d7",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 4,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Tory Horton"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "b239d62f-1814-41d9-819e-370fdec4cf92",
+    "player_id": "ea763123-c3b7-4ed2-bc16-a114b47de87c",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 3,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Harold Fannin"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "50552039-8b34-440a-8310-1905c162013d",
+    "player_id": "c856ca1f-9008-402a-9b6c-acc9c0b64fc6",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 1,
+    "years_total": 3,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Jordan Mason"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "9fbb363d-ca8d-4f89-947f-ae178653db8e",
+    "player_id": "ff5ab3b8-ed1e-4bcd-83c6-087c3670a227",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 1,
+    "years_total": 2,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Jalen Coker"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "d626a45e-1076-4c87-ae88-7ae9be4e9af5",
+    "player_id": "0512a6fe-6c45-4d45-9a6b-c5120efd03f8",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Elijah Arroyo"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "871c1d6c-56b5-4423-8e93-8721ad53f9b8",
+    "player_id": "ed9444ab-5f56-4825-8fe5-9fd811203f40",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 4,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Bo Nix"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "032d9a8c-3ff1-46ae-b9f6-11b0c8e1e53e",
+    "player_id": "1e0ee608-4be6-4bfd-82be-ea2214962c3e",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 3,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Tahj Brooks"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "6eab88e7-6358-46eb-beed-1a315a0411be",
+    "player_id": "d4dfdbb9-bf47-4bfd-b85b-0112b8de8237",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 19,
+    "years_total": 5,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2022,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "James Cook"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "9c0b4706-d428-419c-af73-986f46ff8904",
+    "player_id": "b88bfaf2-f71d-40a0-81f0-36122fba8639",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 83,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 34,
+    "player": {
+      "name": "Ashton Jeanty"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "bf9d6fc7-138b-485a-9b30-145308d3776a",
+    "player_id": "bfc858aa-6c50-40c8-a18e-f2245cf82193",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 35,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 42,
+    "player": {
+      "name": "Emeka Egbuka"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "acf726ff-4ce0-4d69-8ebc-3e3124969e09",
+    "player_id": "53e380d1-253b-4105-86a6-5daa044f25b6",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 33,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 14,
+    "player": {
+      "name": "Jordan Addison"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "ac2dcda1-7fa2-4ff1-85d8-c28bd773ac9e",
+    "player_id": "f1472d8a-b481-45b8-83dc-b01c04c7910f",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 6,
+    "years_total": 3,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Josh Downs"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "e287fb38-cb3f-488d-b8e7-0c4d79e5c51a",
+    "player_id": "7a855682-3bc2-48cf-a5f1-653e3dc22c7d",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 3,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Romeo Doubs"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "f26862c7-b2e3-46cd-ab5a-7f6f4f8ed48b",
+    "player_id": "bcd6cbf1-da32-4926-84f9-1c39461b4cfe",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 19,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 16,
+    "player": {
+      "name": "Brian Thomas"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "bcac8c49-82f2-4d2e-8112-834a18a98420",
+    "player_id": "f2eff77d-071e-4764-a44e-c940d09301e9",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 21,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 26,
+    "player": {
+      "name": "Jayden Higgins"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "345bdbff-b0d8-4791-b34a-00fd9a8e2e61",
+    "player_id": "3a464c4e-8fa0-4bd7-b6b2-469f1a72e0f5",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 15,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 12,
+    "player": {
+      "name": "Keon Coleman"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "d23c8712-1c27-41a9-9579-a3e3ea46285b",
+    "player_id": "a8da17e3-21a0-4cf1-bf77-e7c682a2ad16",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 29,
+    "years_total": 5,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2022,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Kenneth Walker"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "2bc3e9be-e359-425f-b790-e58741466b46",
+    "player_id": "5cd527d8-b05c-4697-9e20-4d89e9963650",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 20,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 8,
+    "player": {
+      "name": "Rashee Rice"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "1080d250-8d12-4f5b-ba8e-cdc00ab0346d",
+    "player_id": "ededeb78-c1c1-4120-901a-5fd0c3aa8e42",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 39,
+    "years_total": 2,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Josh Allen"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "f506b524-5b57-4eea-870e-f748d768d3e5",
+    "player_id": "f072f004-9a80-4e95-a8ce-fdc17b553f62",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 33,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 14,
+    "player": {
+      "name": "Quentin Johnston"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "5827a29c-41f3-4912-b6f1-d42c352b6362",
+    "player_id": "d97904bc-26f6-4f14-9341-a39372e11901",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 4,
+    "years_total": 3,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Tyrone Tracy"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "7048ba42-fea8-41c0-8173-0dc42f85d210",
+    "player_id": "fdd59813-92e4-4df1-b143-420b09138bab",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 3,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Isaac TeSlaa"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "bc01672d-0ad1-4602-9dfb-309d74b9a4e0",
+    "player_id": "bbc2e2be-d70c-4771-a273-73d2dcdecf5e",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 2,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Alec Pierce"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "94bc709a-0574-496c-9ca3-8d2b93e928da",
+    "player_id": "1525fc76-4fa7-4c11-af63-a8eb91e45bbf",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 1,
+    "years_total": 3,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Justice Hill"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "a7c82611-a01a-488d-93ab-bcc355a97344",
+    "player_id": "e1ae298e-cddf-4a9a-b611-f6d24a5d44a1",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 15,
+    "years_total": 2,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Jacory Croskey-Merritt"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "e1c8315c-ef1c-4b48-bf65-dc99a48e064d",
+    "player_id": "5e96f73d-5f42-45a0-b558-a3ca014c62f0",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 10,
+    "years_total": 5,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2022,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Khalil Shakir"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "00ae655a-8339-4fdc-8e77-41903af9a9d3",
+    "player_id": "35f89833-5dd0-4ee2-a223-8ee78cb537e8",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 1,
+    "years_total": 3,
+    "years_remaining": 0,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Tre Tucker"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "7ecc0db2-7956-4d5c-b92c-421f90354ec5",
+    "player_id": "8e269032-b0b5-4b6b-802b-175a956513bc",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Savion Williams"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "ebf7d39f-49fa-4f30-b70e-22b7fe7abcc8",
+    "player_id": "f167ec22-a2bf-4ff3-9932-7dc31d605910",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Jordan James"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "ed80a524-4e9f-4d10-acd6-c448e44c72b0",
+    "player_id": "42031721-1b2f-435e-ad30-b82839d491fb",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2023,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Puka Nacua"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "282bec74-9183-43a0-9ade-c73385ab0770",
+    "player_id": "f4be4712-13b5-4b12-9237-270b6ca9bff8",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:26.667122+00:00",
+    "updated_at": "2026-09-10T05:03:26.667122+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Erick All"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "9889cd5f-1b92-4ca9-8643-959c88cf12a7",
+    "player_id": "64fabcb2-02ab-450b-80da-b89e8f130d07",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 56,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 45,
+    "player": {
+      "name": "Malik Nabers"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "92458b23-6f36-4e62-bdd1-1791b33b76f0",
+    "player_id": "ee4853e7-8c81-4a56-8311-f1ec233c81a5",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 36,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 44,
+    "player": {
+      "name": "Tetairoa McMillan"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "7526d8ec-c5d6-42ad-b8a6-0cadc27ebfbd",
+    "player_id": "c1731b89-5989-451e-ba4a-c931f72e26e4",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 33,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 14,
+    "player": {
+      "name": "RJ Harvey"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "468e08f7-66ec-4b0c-b4f1-37eaf1a29069",
+    "player_id": "a149609c-879f-41b7-8683-25389d5bb48c",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 24,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 10,
+    "player": {
+      "name": "Chris Olave"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "c6703c98-b2bf-4b0e-b227-6f7a01b178b1",
+    "player_id": "9b923c0a-e07b-4798-9051-107e488eef08",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 3,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "J.J. McCarthy"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "e875db92-32b9-4f00-863d-7cff300ccb45",
+    "player_id": "941811cc-b619-4bb1-af22-81a0847d5c75",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 3,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Jaylin Noel"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "d4a1ecb5-a734-41f3-ac6a-6a69e2e72eea",
+    "player_id": "c4aa475b-6e93-4212-9511-19664217263b",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Tai Felton"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "fa5a7899-ffaa-453e-a83e-666a2aef954f",
+    "player_id": "42b213f9-a324-421c-98f4-049d1849fb98",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 3,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Jarquez Hunter"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "beb1c977-dd9a-4d94-84a4-057f1a36e88a",
+    "player_id": "bc970248-0a1b-4aa4-87e7-3225194d85a2",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 2,
+    "years_total": 5,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2024,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Drake Maye"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "282ef92a-38fa-485f-89b5-4b570f317b21",
+    "player_id": "98f6e489-cd74-4dfa-80bd-e1767d13ad60",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 2,
+    "years_total": 3,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Jonathon Brooks"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "28436e78-5de9-4e45-af57-32de20761f63",
+    "player_id": "9582911c-d6ce-4b14-a768-40b954bb9810",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 2,
+    "years_total": 5,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2025,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Brashard Smith"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "62df7633-1074-4028-973b-8c6d8b232699",
+    "player_id": "7fb6393d-9e77-49c3-b087-3d3d00e7e8a4",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 100,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "franchise_tag",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": true,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Bijan Robinson"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "ee7686da-36c9-4598-babe-fd3469c97c05",
+    "player_id": "66eb8ee1-17e4-45ab-825e-154ea9fe5c0a",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 40,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "franchise_tag",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": true,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Ja'Marr Chase"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "49a384ea-2744-4340-8c02-01cbff892646",
+    "player_id": "02368c4d-fb3b-4975-895c-a0298232da58",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 110,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "franchise_tag",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": true,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Christian McCaffrey"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "7d860ec8-fa61-416d-82fa-bf0f8fda5a44",
+    "player_id": "32624e39-240f-4114-90a2-89c9543ffd2c",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 13,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "franchise_tag",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": true,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Amon-Ra St. Brown"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "9192a26e-52df-49b4-9a46-fef500a93bac",
+    "player_id": "1a777b03-6797-47a7-9ff6-f60f69a7fca0",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "fa_extension",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Parker Washington"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "e1a6a758-6b50-4f12-8069-04f8520f2e8d",
+    "player_id": "345e18fb-9f99-4677-b6ab-6cdd68435ff3",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "fa_extension",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Kimani Vidal"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "a1fac430-95ee-4456-9f6a-e3591a21e42c",
+    "player_id": "c5568335-6c3c-4e12-a916-d460d549c8c0",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "fa_extension",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Kenny Gainwell"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "43c39970-77fd-4688-b1a5-d4152b2b1a8e",
+    "player_id": "37e3416d-6414-4905-9ad6-23784fbf1ed7",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "fa_extension",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Jalen Nailor"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "4cf409cc-f3dc-43d6-8ca5-a04e4ab8707f",
+    "player_id": "04914763-9da3-4a84-961c-ec12392f2560",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "fa_extension",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Jalen McMillan"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "883cc880-bd67-492d-a0fc-b77b1776a572",
+    "player_id": "dbba76d5-86de-432a-91be-19d273b92ad1",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "fa_extension",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Jared Goff"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "5f7ed342-9e64-4248-816c-6841604c65ed",
+    "player_id": "6cccff63-35e9-4a66-9f16-7df089617239",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "fa_extension",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Mark Andrews"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "f1f32cbf-2f4e-4aa5-8f02-ccfce284cd05",
+    "player_id": "2c6030d6-974c-419b-a19f-4c87f94018e0",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "fa_extension",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Tyler Shough"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "3cb9e588-1929-4942-8389-5178d1defc32",
+    "player_id": "e0a2ea17-8a6c-4fb8-948e-da7658c00da7",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "fa_extension",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "Pat Freiermuth"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "bfef93e0-ac27-4b2d-9099-1c7309978294",
+    "player_id": "e6721a5e-6b21-4067-b32d-965bf39fb252",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "fa_extension",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-09-10T05:03:27.013426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 0,
+    "player": {
+      "name": "AJ Barner"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "c9e9432e-0446-411b-86ac-df04556fc4c6",
+    "player_id": "e68890da-fd38-4dbb-9835-236156a25493",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 93,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T02:30:09.768+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 38,
+    "player": {
+      "name": "Drake London"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "c0ffa49c-b684-42d6-b9ee-83e62245d595",
+    "player_id": "99bb661e-63ee-43d5-9d8b-a233878699c7",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 86,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T02:14:08.365+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 35,
+    "player": {
+      "name": "Saquon Barkley"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "36e47bb1-6082-416a-bc4c-4b18a85ab92d",
+    "player_id": "ca0d4125-de41-4896-b66e-4aeef85d2d91",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 90,
+    "years_total": 2,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T03:20:41.397+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 36,
+    "player": {
+      "name": "Justin Jefferson"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "917f2e62-d691-4cb0-98a7-609e0490dd28",
+    "player_id": "ab3e0310-b070-4223-aadd-307af4a7bbfe",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 96,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T10:27:30.292+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 39,
+    "player": {
+      "name": "CeeDee Lamb"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "7c53e0df-1c07-4a17-be46-17c916da898f",
+    "player_id": "9e07080d-c97d-4df1-b42c-d788e728ffa2",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 74,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T10:27:30.492+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 30,
+    "player": {
+      "name": "Josh Jacobs"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "8aba8fda-5105-4a4e-9df6-5cc7169e6872",
+    "player_id": "4ca840a0-0ee6-480e-bfc6-96ca51a6b612",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 64,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T10:27:30.725+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 26,
+    "player": {
+      "name": "Kyren Williams"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "4383c47a-080d-44ff-938b-c7c77fa72309",
+    "player_id": "22e0213b-4830-43ed-8423-2bf787642229",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 41,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T10:27:31.035+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 17,
+    "player": {
+      "name": "Lamar Jackson"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "8eb5bf88-db99-4371-ac50-7a94e9ec7c5b",
+    "player_id": "c869aa05-aa94-4e67-a6bf-fa2d7ef51ab3",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 29,
+    "years_total": 3,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T12:53:47.036+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 12,
+    "player": {
+      "name": "Mike Washington Jr."
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "614ce923-28ec-4dea-93f8-847eef2c7585",
+    "player_id": "fef6e13a-bd75-4c12-80ed-58dad399164d",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 21,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T12:53:47.506+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 9,
+    "player": {
+      "name": "Sam LaPorta"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "1e353e30-ac93-4dd5-9b42-f422c056604f",
+    "player_id": "a158041b-633e-4b32-a3d5-62fd5bcda04f",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 74,
+    "years_total": 2,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-06T16:58:27.466+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 30,
+    "player": {
+      "name": "Nico Collins"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "1ae97446-cbba-453f-a639-789e2bdaa5c0",
+    "player_id": "fa33b0d2-e93b-4538-8bcc-ba2d158b929d",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 93,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-06T21:00:16.209+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 38,
+    "player": {
+      "name": "Derrick Henry"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "9716230c-54a8-4fa5-918c-aa0038fc3d12",
+    "player_id": "e88624f2-aad0-484a-aa4d-e46540549b9d",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 43,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-06T21:00:16.892+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 18,
+    "player": {
+      "name": "Jaylen Waddle"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "dc512b7c-543e-4938-9e12-aa5d49e6cff4",
+    "player_id": "3a254245-3497-489d-b98e-d3aad3417870",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 17,
+    "years_total": 3,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-05T15:17:06.58+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 7,
+    "player": {
+      "name": "Joe Burrow"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "05cc9378-194f-445d-9811-e7d802161fe9",
+    "player_id": "efe6b707-dc72-4802-9884-ccdbfef55aa5",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 15,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-05T15:17:06.738+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "Jordyn Tyson"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "3211e79c-0b6c-4a98-984c-eefb035f7c2a",
+    "player_id": "6861401e-e4bd-4f57-923b-52a4992dc3a5",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 11,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-05T15:17:06.874+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 5,
+    "player": {
+      "name": "Kenyon Sadiq"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "37a6f3e0-af6e-4901-8b5d-903146121b6d",
+    "player_id": "70b9efe9-939a-458d-b7a7-96c9c1cdd8a7",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 49,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-27T13:25:33.249+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 20,
+    "player": {
+      "name": "Travis Etienne"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "de15aadc-e01e-43ed-8251-37f91a6fb4db",
+    "player_id": "517c1765-ca02-4ced-b3d1-43cc68e32790",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 86,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-05T15:17:05.516+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 35,
+    "player": {
+      "name": "De'Von Achane"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "5539a29c-272a-44fd-89f9-68ed12dcd8bd",
+    "player_id": "8493ff5d-e940-44c6-a96e-516990947a23",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 63,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T01:31:19.081+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 26,
+    "player": {
+      "name": "Breece Hall"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "b14d05a0-27fd-4f0b-a490-1e4790a29f7a",
+    "player_id": "20938f72-8efb-447d-96c4-9dd511951fbb",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 41,
+    "years_total": 3,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T01:31:19.39+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 17,
+    "player": {
+      "name": "Carnell Tate"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "e8edf60b-d0f8-4a4c-abb9-35b6df0bf377",
+    "player_id": "c2a64548-6912-41dd-b456-e2405797aaf9",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 21,
+    "years_total": 2,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T01:31:19.547+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 9,
+    "player": {
+      "name": "Blake Corum"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "f6c60319-c9c6-4b8b-9761-b538045b000a",
+    "player_id": "4cac3fbc-5905-4c6c-8fc8-5f3dc0c1b989",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 4,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T01:31:20.123+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Antonio Williams"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "13206a5f-5e1e-45be-8dc1-75ed96d88cd1",
+    "player_id": "455d679d-9771-4cc4-8c61-d5e00d325c74",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 3,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T02:14:09.481+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Ty Simpson"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "39e9dbfa-8946-4bdb-be96-7754f2265be2",
+    "player_id": "02b42817-20f8-4c5d-a67c-d1d5b93a7e93",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 50,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T02:30:10.301+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 20,
+    "player": {
+      "name": "Jadarian Price"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "97496099-e3b9-4c0e-bfbb-0872d0ab4c3d",
+    "player_id": "5a3cf7a9-8f25-4337-a229-b6454138b7b0",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 60,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T02:14:08.794+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 24,
+    "player": {
+      "name": "Javonte Williams"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "b110235a-50f1-4bd6-b905-791090d04abf",
+    "player_id": "17810e5f-aa46-4ccc-bde9-8443a380ed3e",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 32,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T02:30:10.551+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 13,
+    "player": {
+      "name": "Tony Pollard"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "b50ad5b6-608d-4cb7-8179-93cf92d99774",
+    "player_id": "68fab4ea-eaf4-49c8-84fc-393d5b64d966",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 18,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T02:30:10.792+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 8,
+    "player": {
+      "name": "Kyle Pitts"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "fd6c1760-1b64-4333-8164-fc6155681e9e",
+    "player_id": "198f0a3c-7533-44cb-a0c2-a93bb927cd7a",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 1,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T02:30:12.846+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Eli Raridon"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "5d013452-3018-4d50-b4e0-6b862bd38b3c",
+    "player_id": "f2f770f2-e340-4f29-94fb-36f40d9f779c",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 58,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T03:27:55.092+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 24,
+    "player": {
+      "name": "Tee Higgins"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "8d276fc6-0299-409b-b35a-85fc87523f83",
+    "player_id": "206c6484-7d01-4a4c-a6d5-095d48491571",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 43,
+    "years_total": 2,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T03:27:55.382+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 18,
+    "player": {
+      "name": "Jaylen Warren"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "b46c8713-d2ad-49f3-9bf7-50736a219913",
+    "player_id": "8a2c8fcd-57a9-4084-8f50-14c72eefbdf8",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 30,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T03:27:55.619+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 12,
+    "player": {
+      "name": "DK Metcalf"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "0da2805a-8456-4ad5-8fb0-6299e2d58c38",
+    "player_id": "e850e30a-7124-4760-815b-5cf8ea2c0697",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 26,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T03:27:55.81+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 11,
+    "player": {
+      "name": "Rico Dowdle"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "436ee659-3b63-49b5-8905-e78ba5040d0e",
+    "player_id": "3db5c8d3-b54e-416e-95fe-03c4158bb73d",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 13,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T03:27:56.04+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "Dalton Kincaid"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "dc91ddf4-a6a8-40d9-820d-502e86cb8a89",
+    "player_id": "9680f0fe-0b5d-40aa-b652-8fca0dea15fd",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 8,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T03:27:56.229+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Jake Ferguson"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "e11dcded-875d-457c-ab7c-c998afbc3b6a",
+    "player_id": "e9ec85f1-289a-408e-b8c4-86d7953ffdab",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 3,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T03:27:56.853+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Sam Darnold"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "96af2d8f-0e20-4142-9719-69ac14f12578",
+    "player_id": "84690447-6ee3-4e2b-9c32-24e71b0ed03d",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 44,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T10:27:30.864+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 18,
+    "player": {
+      "name": "D'Andre Swift"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "f712c19e-fe24-460a-bbdf-044be7c290d9",
+    "player_id": "64adf9ed-d348-4a72-a0f6-9d47342463ca",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 27,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T10:27:31.185+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 11,
+    "player": {
+      "name": "Makai Lemon"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "38a6f410-8b38-4430-af43-d09ec0befff0",
+    "player_id": "d2701eb1-2400-405e-beda-7409f9f12815",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 55,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T12:53:45.099+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 22,
+    "player": {
+      "name": "DeVonta Smith"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "5bcb7694-c618-4967-9d62-c6c22b54e632",
+    "player_id": "2586163b-4896-477e-88fb-d27a87c7bbe6",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 43,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T12:53:45.919+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 18,
+    "player": {
+      "name": "David Montgomery"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "396ec016-1f9d-470b-8607-3341e2ad5e49",
+    "player_id": "0e1d9984-89d6-4f69-b160-0b9888df28ed",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 40,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-03T12:53:46.558+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 16,
+    "player": {
+      "name": "Terry McLaurin"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "784eb4b3-4f70-4952-a4f6-33b77e09b44a",
+    "player_id": "493fbb97-782c-480d-b0a1-5a7f888fc28a",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 7,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T12:53:48.477+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Jerry Jeudy"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "cbd092c9-f842-4b57-a742-02753d4fd85a",
+    "player_id": "32614c26-d823-4d70-bbb9-09045bdb4fb5",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 7,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T12:53:48.957+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Dak Prescott"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "6b6b1761-6d1a-41cf-bb82-a3126c4da0ce",
+    "player_id": "11c3cb88-1796-44d3-9d97-70742864cc4e",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 6,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T12:53:49.277+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Matthew Stafford"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "e8870faa-0258-4fff-95ed-114348cab933",
+    "player_id": "d891029a-fc66-4434-9c08-82930a725504",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 27,
+    "years_total": 2,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-04T15:18:00.268+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 11,
+    "player": {
+      "name": "Chuba Hubbard"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "4ca9dbf8-4e93-41e1-8f57-cf8bf9ce991c",
+    "player_id": "1ac5cbb5-d653-4f00-b2bb-f727ddce3c68",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 22,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-04T15:18:00.506+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 9,
+    "player": {
+      "name": "Chris Godwin"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "bad7a6c1-bba9-4894-89f8-a38a67de6a27",
+    "player_id": "a0aa33e6-2220-4b68-98ea-7c71954343d8",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 21,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-04T15:18:00.699+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 9,
+    "player": {
+      "name": "Xavier Worthy"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "91f27582-1ea5-4619-bb5a-7bf93d98fb5b",
+    "player_id": "97c084f6-8577-4c18-9d08-33ccf5ac4fbc",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 20,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-04T15:18:00.913+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 8,
+    "player": {
+      "name": "Kyle Monangai"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "b0377ea8-2fe6-4192-84ce-1244a08fc6bc",
+    "player_id": "a9ca69bf-740e-4023-b7ef-0a18eaf6b893",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 14,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-04T15:18:01.316+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "Stefon Diggs"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "412281a7-64a9-45be-be1e-188fdf7d4377",
+    "player_id": "ddf0abf8-f587-469a-9864-643aeef85769",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 9,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-04T15:18:01.693+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Deebo Samuel"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "abfdd295-97cd-440b-bbbf-36cf806a4193",
+    "player_id": "e0175f54-e7fa-4220-979b-16e44409abda",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 7,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-04T15:18:02.14+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Justin Herbert"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "f11afee6-f3d7-42f8-a729-709e883c3371",
+    "player_id": "322b441b-3ff8-4a43-a026-e423ec87b602",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 5,
+    "years_total": 3,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-04T15:18:02.478+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Trevor Lawrence"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "626a147d-6457-4d04-a5c8-bd70f25686c0",
+    "player_id": "bb4e3bfb-15c2-4ea9-9d53-09f4cc4005f2",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 40,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-05T15:17:06.252+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 16,
+    "player": {
+      "name": "DJ Moore"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "2b856ff1-d2b2-4e74-919a-1163e182ccb9",
+    "player_id": "115d5eaf-0439-4329-b0d1-2ee1542361b7",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 43,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-06T16:58:27.787+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 18,
+    "player": {
+      "name": "Mike Evans"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "d690bc9f-4cdc-422c-89e2-20e5f82d6f41",
+    "player_id": "fb3a0bae-e9e2-4f49-81cb-cfab2d65093f",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 40,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-06T16:58:27.958+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 16,
+    "player": {
+      "name": "Davante Adams"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "3544f824-70bc-4c59-a98e-9fa54d61f916",
+    "player_id": "8e28a558-2540-4033-919c-bf62d75baa6e",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 31,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-06T16:58:28.117+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 13,
+    "player": {
+      "name": "Rhamondre Stevenson"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "fea11d92-8934-4052-b824-19f0c612afaa",
+    "player_id": "a9ffb1a8-3ce4-46af-a512-5e1602a356fd",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 23,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-06T16:58:28.27+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 10,
+    "player": {
+      "name": "J.K. Dobbins"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "ef48b1b6-1c40-4e21-8423-81c233913883",
+    "player_id": "6db9e33e-4d55-49c5-a1a8-b184cffb5b46",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 11,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-06T16:58:28.583+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 5,
+    "player": {
+      "name": "Tyler Allgeier"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "221826a2-9b0e-4d5e-a809-eb787006332f",
+    "player_id": "5f232e55-e619-4fe3-b655-660331619ccf",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 7,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-06T16:58:28.753+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Tank Bigsby"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "7e9f079d-913c-41bf-9c12-969ab9847705",
+    "player_id": "08e3136e-1557-4cea-8c10-470b61b597fe",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 6,
+    "years_total": 2,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-06T16:58:28.925+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Patrick Mahomes"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "bdfff413-c7ae-4be9-adf6-6bf111fe332e",
+    "player_id": "3ef0ab9f-33f3-4742-b496-8cffbc4b07ee",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-06T16:58:29.072+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Malik Willis"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "1b8805c5-a17f-4d69-9a7b-3c4d48e159ea",
+    "player_id": "d95eca9a-a336-4127-9547-afea3d0d5e09",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 13,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-06T21:00:17.797+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "George Kittle"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "00303bc5-d866-4acb-b1ef-7cb41d6d1bb9",
+    "player_id": "e032364f-9dfe-4a6d-944a-e1589ae91eb9",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 10,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.013426+00:00",
+    "updated_at": "2026-11-06T21:00:18.413+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Travis Kelce"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "daa2cfda-8dbf-4bce-89c7-672aa68cfe15",
+    "player_id": "f871808e-2585-42b0-83c6-fb97e64a97cd",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 8,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-06T21:00:19.692+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Kyler Murray"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "c4336701-2a2e-4472-a6db-f3ebceb90ae6",
+    "player_id": "7872fa30-83c6-433e-bb4a-809dfff0f668",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 4,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-05T15:17:07.476+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Jauan Jennings"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "cc7af953-cd57-4e6a-9925-e1cbe299fa97",
+    "player_id": "3f2f1608-6f92-4477-ad43-2bf41d950cc4",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 10,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-27T13:25:34.485+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Kaytron Allen"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "4bca8e5c-3546-46cf-abbe-646dbcf679ce",
+    "player_id": "d54eb850-bd40-488f-99ce-09e65dd2045c",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 9,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-05T15:17:07.045+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Zach Charbonnet"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "0cfbfec9-e99f-40e2-925f-33c6beae11f9",
+    "player_id": "15f6e6d7-8efb-498c-aeca-55055c0c95fb",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 13,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T01:31:19.677+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "MarShawn Lloyd"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "43ca1e65-bc4b-4169-aa7a-6a78102a58cd",
+    "player_id": "76663bc3-dc87-483c-bae5-b2eff820e868",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 8,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T01:31:19.87+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Dylan Sampson"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "7eef5097-6b13-4a74-ba8f-5942f9f09db8",
+    "player_id": "09b4d425-0085-4e21-ab6e-67dd1a72369e",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 4,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T01:31:19.999+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Jaydon Blue"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "4ae6bcda-b4da-45be-8cbf-a9c573f7fc1c",
+    "player_id": "fa9b7f70-b5db-4b29-9c13-fa9960bb501d",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 4,
+    "years_total": 2,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T01:31:20.301+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Carson Beck"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "ddc95817-45e4-48ac-acc3-3f2ff91bd725",
+    "player_id": "fab39fab-49c5-444c-96c5-4e3a3c71a9da",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 4,
+    "years_total": 2,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T01:31:20.426+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "James Conner"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "5208f4c4-8131-4d06-bb4f-1155198bcc0f",
+    "player_id": "665e3a6f-ce81-4c8c-81d1-62499b6db1db",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 3,
+    "years_total": 3,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T01:31:20.555+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Zachariah Branch"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "629392cb-3985-4dd9-9e67-ccf0a088369a",
+    "player_id": "36470062-5afd-4713-b5f4-6422f8d4d743",
+    "owner_id": "9e2f7760-bf03-4c03-8da9-4cf5b1de217c",
+    "salary": 2,
+    "years_total": 2,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T01:31:20.663+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Greg Dulcich"
+    },
+    "owner": {
+      "owner_name": "Scott Moran"
+    }
+  },
+  {
+    "id": "f516f29c-4e8f-44a0-bc11-710466ec0626",
+    "player_id": "82e8c140-0445-4681-83d3-3a2dc20b0490",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T02:14:09.343+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Najee Harris"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "89e0af87-136a-4a96-9cfa-0a1c6c2e93be",
+    "player_id": "dadd7c52-8ffa-477a-8e15-7f188448c671",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 2,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T02:30:11.473+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Fernando Mendoza"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "d1dbd671-7289-43f9-8b8b-577ffae9e616",
+    "player_id": "f430d125-2398-4903-85f7-554a98724e96",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 9,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T02:14:08.978+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Alvin Kamara"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "143f35b4-f8c0-47ee-90fd-a1f94ed11472",
+    "player_id": "2c73ad06-cc8d-4adf-a3c8-b66190bd1f6c",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T02:30:12.374+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Terrance Ferguson"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "ea42bc7d-3e53-49fd-be55-f857ef70fae1",
+    "player_id": "fe33469a-f74e-4c5d-a128-639caae3dfa5",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 8,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T03:20:41.786+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Denzel Boston"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "d334be5e-22c2-4536-87d0-c454ef0c4e1a",
+    "player_id": "b3253c91-bd1d-44ab-98f4-ccb610f732cf",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T03:20:42.349+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Rashid Shaheed"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "67827020-d430-4ca9-b83b-e0ec261309a8",
+    "player_id": "601a37f5-eb5c-4bca-b4e5-356fba8362c4",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 3,
+    "years_total": 3,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T03:20:42.691+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Chris Bell"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "8326c9c1-c773-46f8-8b47-dcdd07728fee",
+    "player_id": "93c44309-1273-4d92-9abc-dfaf07d46a53",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 3,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T03:20:42.861+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Dalton Schultz"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "b2e0fe02-e215-4ac4-95db-3c6f68003eb1",
+    "player_id": "5b3619bb-9c11-4b3d-b3f3-8ee09bcc940b",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 6,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T03:27:56.441+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Kaelon Black"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "138e3976-8edc-4ae1-a183-1a69516396e3",
+    "player_id": "2b01880b-8d62-4566-8e2f-6d24150e259b",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 3,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-03T03:27:56.63+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Oscar Delp"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "a6f0f95e-058e-4d8e-ac29-1264f6b04a79",
+    "player_id": "8d6e9586-912c-4dc5-bee0-560ba0a2d497",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T03:27:57.298+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Troy Franklin"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "d05d3667-5ea9-489d-b043-a3f3d872d568",
+    "player_id": "123293f2-d2d4-4dde-8ccc-bc07a75be6de",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T03:27:58.053+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Ryan Flournoy"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "72f5451a-3f4a-4628-900d-c5835c8e689a",
+    "player_id": "914081a1-e6e1-42ea-91d8-84f1f3a90ec0",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 3,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T10:27:31.461+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Juwan Johnson"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "b7d94ac5-5628-47f6-ba42-1a9ca42edc75",
+    "player_id": "e09a3305-767e-4778-b886-d7223c082111",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T10:27:31.644+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Daniel Jones"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "0af07e61-bc77-4d2c-9671-0594f00f5d64",
+    "player_id": "b332a5e8-3f9d-4ba1-9ed3-62a29768fad0",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 8,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T12:53:47.987+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Hunter Henry"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "9e42d50a-2d58-4c96-937b-4582363b6bff",
+    "player_id": "f30bf5a5-65b4-49cd-83f8-140303756e51",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 4,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T12:53:49.748+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Tre' Harris"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "be5ac11b-9f61-41b8-8e44-e882c8663c1e",
+    "player_id": "34c811c5-97bc-467c-ba55-ac11346ea029",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 3,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T12:53:50.388+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Jaylen Wright"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "8f98f381-85e2-4869-b2cf-297e073ec582",
+    "player_id": "a47417f3-6290-4aca-8528-4f928fb2ed20",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 18,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-04T15:18:01.129+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 8,
+    "player": {
+      "name": "KC Concepcion"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "1f359580-6a1a-46d3-acce-e49521c0460b",
+    "player_id": "b27dd6fa-c49a-4fb9-8da4-13ea93e83fb8",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 13,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-04T15:18:01.493+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "Omar Cooper Jr."
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "1358f1f0-826f-47ec-b8b2-fa44ceb8834e",
+    "player_id": "8b6da304-f962-43f3-9913-b9308cc7cc72",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 8,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-04T15:18:01.946+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Ray Davis"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "7df394c9-641e-4382-963d-66425b49c483",
+    "player_id": "cb15e486-c6a1-4d85-9175-e3598e2f01f1",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 6,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-04T15:18:02.307+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Germie Bernard"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "d934a8d5-01f2-448d-b4e7-ae65cfcf0d7f",
+    "player_id": "38e8e105-361e-4044-a2a6-2581c5e2bf07",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-04T15:18:02.642+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Tyjae Spears"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "335e3801-70ae-4a91-80b6-431451ad35cb",
+    "player_id": "61196077-6729-4d5b-93b1-e839caab2fff",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 1,
+    "years_total": 3,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-04T15:18:03.511+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Bryce Young"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "cdf0f0ce-9833-4e92-8fbe-6f705aeee38c",
+    "player_id": "36e887b5-fea1-4de9-bf13-c9ee4058378c",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 5,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-05T15:17:07.183+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Caleb Douglas"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "a3125290-d4dc-4b09-9a47-1b39a40ee56e",
+    "player_id": "d3b8ecdb-3d9a-44b9-9ec7-645297253ed2",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 6,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-27T13:25:34.983+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Seth McGowan"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "2fefe664-01e2-49bc-ad91-071896cc7a2a",
+    "player_id": "36e683b9-50ca-407e-b830-9e291c97cf66",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 6,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-27T13:25:35.219+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Malachi Fields"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "2c23aab6-e044-479b-bcd8-1844d315e2a8",
+    "player_id": "93292889-8c86-4e53-9288-f6b0a0ca8583",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 4,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-27T13:25:35.614+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Calvin Ridley"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "5e3ba941-86e3-4237-a9f2-1ce4b2a6a3f5",
+    "player_id": "885d8c0a-b946-42a8-b3c1-2e9ff2acc56a",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 4,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-27T13:25:35.841+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Baker Mayfield"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "3c454d7e-fb68-4406-ae28-1531d44418eb",
+    "player_id": "7209db13-65ab-42fd-95aa-3ff6157528bc",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 3,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-27T13:25:36.03+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Dontayvion Wicks"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "9fe9375d-5039-442f-87d1-5f147850b0db",
+    "player_id": "8de009fc-ae0e-466e-a56b-ed739a5d4df4",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 1,
+    "years_total": 3,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-27T13:25:36.411+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Rashod Bateman"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "3483d603-00d8-4509-8dc7-889b99981ee6",
+    "player_id": "2992c1d8-e8ee-45d7-8230-a59d9cce4096",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 18,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-27T13:25:33.666+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 8,
+    "player": {
+      "name": "Jakobi Meyers"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "e4394373-c628-4816-980d-de97aa3f9ef1",
+    "player_id": "4388608c-0eb2-40d0-95e1-5dc81a6d69ea",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 13,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-06T16:58:28.43+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "Aaron Jones"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "ac4e9517-fffd-487f-a4d9-20ae4827387f",
+    "player_id": "287f5ef3-16a5-4775-a638-93c248aeaa37",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 55,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-06T21:00:16.673+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 22,
+    "player": {
+      "name": "Courtland Sutton"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "562356e6-20f6-4eb5-9f8c-8e48b0204448",
+    "player_id": "bf34f529-305f-4125-b8c0-776d0c38df80",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 13,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-06T21:00:17.388+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "Jonah Coleman"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "4b787f6b-f8d4-4b17-bad6-e380cb90f8d8",
+    "player_id": "4109954f-bf22-4168-84ec-42ceeaf53935",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 9,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.197572+00:00",
+    "updated_at": "2026-11-06T21:00:18.843+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Nicholas Singleton"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "9f90a7f0-c805-4cb8-9d4b-525e93c7daaf",
+    "player_id": "51043e4f-5f47-4751-a6f4-1be6f10fc2f9",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 8,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-06T21:00:19.299+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 4,
+    "player": {
+      "name": "Emmett Johnson"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "a1112393-ca3e-4da0-961c-b25f559e47ab",
+    "player_id": "894ed1d6-424b-4a5e-9aba-87d130e46773",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 7,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-06T21:00:20.196+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 3,
+    "player": {
+      "name": "Ja'Kobi Lane"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "5844e050-233b-47b4-bb1b-26228ce9e90e",
+    "player_id": "cf60b3b3-5acb-4de2-912a-1463ad991275",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-06T21:00:20.415+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Braelon Allen"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "398c29bf-75d4-4429-81e7-beee0357888b",
+    "player_id": "4520491b-b008-4f3f-b7e3-57ae16a544a8",
+    "owner_id": "19674029-2673-48ae-81d1-61272105d2b5",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-06T21:00:20.768+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "David Njoku"
+    },
+    "owner": {
+      "owner_name": "Brad Wandell"
+    }
+  },
+  {
+    "id": "a255187e-171e-4a66-b0aa-1f8af3b92b1c",
+    "player_id": "b300b8af-030d-49e2-853f-e1d98362e63a",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 13,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-27T13:25:34.075+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 6,
+    "player": {
+      "name": "Dallas Goedert"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "a0f7bb15-ccad-4dcd-89a5-ba14804d27cc",
+    "player_id": "df288b5c-c15a-4057-b339-db68dfac99e0",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-05T15:17:07.911+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Cooper Kupp"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "2e36dd1a-a057-42d5-9d89-4faa6d3fec23",
+    "player_id": "be1bed9b-1f6d-47fe-ae81-390444e66cd3",
+    "owner_id": "9e53ee3b-3785-4561-be88-327184991f9b",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-27T13:25:36.228+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Ty Johnson"
+    },
+    "owner": {
+      "owner_name": "Nick Meyer"
+    }
+  },
+  {
+    "id": "289d506e-5d13-483d-a791-cda67062b9b6",
+    "player_id": "4af6bc27-ca26-457c-af0d-131dd82fdd26",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 3,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-05T15:17:07.623+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Adam Randall"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "b33065d5-ef9d-4455-8236-d46cfb2deb7b",
+    "player_id": "e47e2b40-81a5-40ac-8cfc-a61a514398ad",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T02:14:09.628+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Trey Benson"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "372f6a9b-815d-4a28-ad0f-529ac5fcabc6",
+    "player_id": "ca55736e-3a70-4e04-8bec-05a2bf3fad3d",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 3,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T02:30:11.258+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Demond Claiborne"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "9a4c2860-6a47-44d3-a2c2-165e2c5eac87",
+    "player_id": "2518b45f-fd75-4f7b-8349-70357b041020",
+    "owner_id": "ece74830-7633-4ff5-9a8c-c8a9e172fbf3",
+    "salary": 5,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T02:14:09.144+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Keenan Allen"
+    },
+    "owner": {
+      "owner_name": "Nick Scott"
+    }
+  },
+  {
+    "id": "e9d53d95-857e-418e-b9b0-b33920eb218f",
+    "player_id": "c4e3ded8-76a3-42b3-a47a-6afc39b97e9e",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T02:30:11.732+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Jacoby Brissett"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "0c0d1846-202d-43c2-9d72-0ebbddb79acd",
+    "player_id": "9c9dfc9a-8c03-4f86-822e-d37a4054ff88",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T02:30:11.935+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Elijah Sarratt"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "0458822e-3925-4d70-91e1-80d39f3f347f",
+    "player_id": "375602e8-8990-40c5-98ee-b9518a872790",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T02:30:12.141+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Kaleb Johnson"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "d5099063-c789-4a9d-b781-4e03c0a5f2f8",
+    "player_id": "991e770a-e97b-4e3e-a380-1d0d1496413d",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T02:30:12.593+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Ted Hurst III"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "bd1306a6-2c37-4d6c-a033-57f462fd2430",
+    "player_id": "5124d435-9a09-4460-8f03-4a088b8e9ba6",
+    "owner_id": "b665bd6e-fe8f-466f-a7aa-4246227843a7",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T02:30:13.052+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Skyler Bell"
+    },
+    "owner": {
+      "owner_name": "Johnny Goodwin"
+    }
+  },
+  {
+    "id": "6413556a-c7ef-45be-9180-bfb6a78a15d7",
+    "player_id": "1ee040da-b67c-4d27-966c-d628795fa65f",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 2,
+    "years_total": 5,
+    "years_remaining": 5,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T03:20:43.861+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Chris Brazzell II"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "94783188-9db4-480e-9104-edef6fd5f2cf",
+    "player_id": "511b698f-6631-4698-b1d8-0649ff06219d",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 1,
+    "years_total": 3,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T03:20:44.011+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Michael Penix"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "96e1fa19-34ae-49e3-8947-177efbe2de12",
+    "player_id": "e4cd21ca-1b24-4b13-a175-28f2aff71bcf",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T03:20:44.704+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Kendre Miller"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "e1d864ef-4ec2-4b10-ba6f-17c58200dd08",
+    "player_id": "c7fa0797-b25a-4284-9abd-104b615f2a34",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T03:20:44.847+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Devin Singletary"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "03060551-918e-4def-90fa-7eafddd5f82e",
+    "player_id": "aefdf1b8-c670-4767-a789-721bc62a197b",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T03:20:45.005+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Brandon Aiyuk"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "11a79be2-2f53-4d7e-9985-f028325a3283",
+    "player_id": "07d00434-1170-4c14-b76d-ed783ce5d1cd",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T03:20:45.164+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Xavier Legette"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "3533c727-0a0c-48b4-ab11-f07a7de1f01a",
+    "player_id": "4f708b7c-d26b-4863-b1cb-8ea37b5ad39c",
+    "owner_id": "16f6bc6e-f494-4f55-bbc2-31c8b63a0865",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T03:20:45.299+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "DJ Giddens"
+    },
+    "owner": {
+      "owner_name": "Zach Moore"
+    }
+  },
+  {
+    "id": "70df7770-2d68-4990-80a7-e2c92d53272e",
+    "player_id": "a376a323-c859-4a46-abd0-79d0354b14c6",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 2,
+    "years_total": 3,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T03:27:57.064+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Emanuel Wilson"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "b4f5bca4-48d2-4bc5-9788-4cd96a2e9dda",
+    "player_id": "481122c5-a291-4e6c-a229-175d66454ed4",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T03:27:57.47+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Cyrus Allen"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "e8d8ce02-ee00-4a37-a20f-2020f71454d3",
+    "player_id": "ac6fcc67-96eb-4617-ace6-08082e49380c",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T03:27:57.64+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Isaiah Davis"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "0266236e-a56d-4a76-a134-15f1da36d6a7",
+    "player_id": "9a80efe0-acf3-4638-89e0-073ecdda0161",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 1,
+    "years_total": 3,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T03:27:57.831+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Mason Taylor"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "6a2bf6e9-2f07-4d72-8174-33d46f09a608",
+    "player_id": "237b1e39-bace-48da-a780-34faf0125ba8",
+    "owner_id": "625503df-82fc-4a82-a0c2-8743e61b3b9a",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T03:27:58.245+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Aaron Rodgers"
+    },
+    "owner": {
+      "owner_name": "Tyler Bulger"
+    }
+  },
+  {
+    "id": "a7f5a834-f83c-4824-a666-c179d951ce4f",
+    "player_id": "3a2b5c75-82e5-4c80-a1f0-dd21d9ac5a3c",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 4,
+    "years_total": 3,
+    "years_remaining": 3,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-03T10:27:31.324+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "Malik Washington"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "6f2c3e7c-9172-463a-89ce-4f9adbe68883",
+    "player_id": "85ff3ac7-bf87-4e45-aec1-9e90d5ecbe76",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T10:27:31.78+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Malik Davis"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "976dcb7c-316a-4c60-9dbd-2a2eb0b12102",
+    "player_id": "72559397-9fe2-4f79-8e77-3fc35abc9ff9",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T10:27:31.921+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Geno Smith"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "ce02a0c9-e380-43aa-a9a9-16329c85871d",
+    "player_id": "0d7b6bcd-482a-4191-a71e-14277317867d",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T10:27:32.063+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Evan Engram"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "b46f8bc4-8a90-4b54-83f7-d7a5a9225f16",
+    "player_id": "f6d203dd-a708-476f-af80-cdd2bd0fd439",
+    "owner_id": "6d256a6f-0f4a-4d50-85b2-fce8fdc082b1",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T10:27:32.194+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Brenen Thompson"
+    },
+    "owner": {
+      "owner_name": "Josh Sacks"
+    }
+  },
+  {
+    "id": "0c3c2608-4823-4532-99cc-090816018799",
+    "player_id": "ddd0a96e-8eb7-4331-b805-9f2e1db55523",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T12:53:50.706+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Ricky Pearsall"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "fe2dfe8a-8f92-4192-802d-b20ff4c20084",
+    "player_id": "9063f573-d4f2-4da2-9bb8-e8e7424d09f9",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T12:53:51.186+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Tyquan Thornton"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "746c2466-f8e1-43e4-a7bf-97d858171f8a",
+    "player_id": "844c0a75-9f10-4b6f-9cdf-8c040838b915",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T12:53:51.667+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Tyreek Hill"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "8bbb1743-7bf0-410f-a52f-f2ac5fe260d7",
+    "player_id": "75980e2e-4dd1-4584-8eb2-1d8afdb02e1f",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T12:53:52.145+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Chimere Dike"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "1153ab60-2efc-4546-b2a6-de4c200cfda5",
+    "player_id": "e5b55475-8361-4421-809d-c7233149caab",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T12:53:52.466+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Devaughn Vele"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "eec2493f-8571-4b55-9098-5b04ace30703",
+    "player_id": "4feb3b17-9ed9-41a1-9c70-f3b00321edb1",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T12:53:52.946+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Samaje Perine"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "b20c1301-d925-43d8-9d81-2ef5c4257275",
+    "player_id": "afb3c7b3-b461-442f-a4cb-9b9006b11bbb",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T12:53:53.267+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Hollywood Brown"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "ba2ddaa4-ba78-4a65-b3c8-bc71f2511953",
+    "player_id": "eb476333-edf7-4219-88cd-daaed2f308d5",
+    "owner_id": "d1f39551-5317-467f-a7fd-6cc23442e899",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-03T12:53:53.747+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Kirk Cousins"
+    },
+    "owner": {
+      "owner_name": "Brent Alexander"
+    }
+  },
+  {
+    "id": "24622107-0e32-426e-9ae2-3b5a8bcaa8fd",
+    "player_id": "df2dba15-a4b2-46f3-ae4f-1052821170cf",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 3,
+    "years_total": 2,
+    "years_remaining": 2,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-04T15:18:02.819+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 2,
+    "player": {
+      "name": "T.J. Hockenson"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "ff5f4490-8a95-4693-9877-a86f6eeed242",
+    "player_id": "5b666c49-a0fd-4d4e-83ad-f6699a9e237b",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-04T15:18:03.002+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Gunnar Helm"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "525614e8-eea1-478f-93de-a0c08fb1e678",
+    "player_id": "a9b5eae5-72ae-47ce-aba8-ffa67f567e2b",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-04T15:18:03.169+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Ollie Gordon"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "2eba1cf5-0b0c-4417-b9ab-8d3369e33513",
+    "player_id": "d8056a34-9ac2-4044-9b43-589ad3dc6d52",
+    "owner_id": "5d589952-dec8-4bad-9f38-708f688de393",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-04T15:18:03.34+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Christian Kirk"
+    },
+    "owner": {
+      "owner_name": "Tim Meyers"
+    }
+  },
+  {
+    "id": "4f27b62d-d813-4ae3-ae29-858b21a90204",
+    "player_id": "d57111a9-e46c-4bc8-b3bb-b461790dd32c",
+    "owner_id": "8d8fa823-30cb-4ca8-afa5-cdcf59afdb15",
+    "salary": 2,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.365397+00:00",
+    "updated_at": "2026-11-05T15:17:07.759+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Darnell Mooney"
+    },
+    "owner": {
+      "owner_name": "Corey Whitehead & Rob Green"
+    }
+  },
+  {
+    "id": "cea5a622-82c4-4308-ad2f-b80e5f861ece",
+    "player_id": "01f2ad19-5453-4105-83d8-1105e655ce16",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-06T16:58:29.225+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Darius Slayton"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "610906bf-f64f-4903-af7a-91e38443013b",
+    "player_id": "8dd0750c-7ce0-48e5-aa0c-3e6d702f0317",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-06T16:58:29.37+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "George Holani"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "7e2800e2-df08-4177-8162-6521069ff31b",
+    "player_id": "0d4a5a01-a1db-4333-8f54-d1ec68598a8c",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-06T16:58:29.52+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Colby Parkinson"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "f39d6ce1-c4d6-4cb4-a6b0-84e6bc2dd632",
+    "player_id": "3a8d92bd-c6ad-405c-b5fa-2b912e869d6e",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-06T16:58:29.683+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Chris Brooks"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  },
+  {
+    "id": "0f4db83d-b7e0-4833-8242-92ce1f533d47",
+    "player_id": "6056ac95-bb82-44bd-8e0a-bd791ffa15c6",
+    "owner_id": "871a1a6f-f433-4fbf-a322-4813da065d47",
+    "salary": 1,
+    "years_total": 1,
+    "years_remaining": 1,
+    "acquisition_type": "auction",
+    "acquisition_year": 2026,
+    "is_franchise_tagged": false,
+    "notes": null,
+    "created_at": "2026-09-10T05:03:27.72459+00:00",
+    "updated_at": "2026-11-06T16:58:29.818+00:00",
+    "contract_status": "active",
+    "offseason_decision": "pending",
+    "dead_cap_if_cut": 1,
+    "player": {
+      "name": "Tua Tagovailoa"
+    },
+    "owner": {
+      "owner_name": "Ryan Hossick"
+    }
+  }
+]

@@ -2,6 +2,16 @@ import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import AdminLayout from '../../../components/AdminLayout'
 import { supabase } from '../../../lib/supabase'
+import { LEAGUE_PHASES, getPhaseConfig } from '../../../lib/leaguePhases'
+import type { LeaguePhase } from '../../../types/salarycap'
+
+const PHASE_COLORS: Record<LeaguePhase, string> = {
+  offseason: 'bg-amber-600 hover:bg-amber-700',
+  pre_draft: 'bg-blue-600 hover:bg-blue-700',
+  auction: 'bg-purple-600 hover:bg-purple-700',
+  post_draft: 'bg-indigo-600 hover:bg-indigo-700',
+  in_season: 'bg-emerald-600 hover:bg-emerald-700',
+}
 
 interface PendingPlayer {
   id: string
@@ -96,6 +106,19 @@ export default function AdminSalaryCap() {
   const [ownerProgress, setOwnerProgress] = useState<OwnerProgress[]>([])
   const [availability, setAvailability] = useState<Record<string, string[]>>({})
   const [expandedOwner, setExpandedOwner] = useState<string | null>(null)
+  const [currentPhase, setCurrentPhase] = useState<string | null>(null)
+  const [phaseUpdating, setPhaseUpdating] = useState(false)
+  const [sleeperSyncing, setSleeperSyncing] = useState(false)
+  const [sleeperSyncResult, setSleeperSyncResult] = useState<{
+    success: boolean
+    trades?: number
+    pickups?: number
+    drops?: number
+    changes?: string[]
+    errors?: string[]
+    lastSync?: string
+  } | null>(null)
+  const [lastSyncTime, setLastSyncTime] = useState<string | null>(null)
 
   const apiBase = import.meta.env.VITE_API_URL || ''
 
@@ -105,6 +128,16 @@ export default function AdminSalaryCap() {
 
   async function loadData() {
     try {
+      // Fetch current league phase from settings
+      const { data: settingsData } = await supabase
+        .from('salarycap_settings')
+        .select('league_phase')
+        .single()
+
+      if (settingsData?.league_phase) {
+        setCurrentPhase(settingsData.league_phase)
+      }
+
       // Fetch owners with franchise tag decision
       const { data: ownersData, error: ownersError } = await supabase
         .from('salarycap_owners')
@@ -217,6 +250,23 @@ export default function AdminSalaryCap() {
 
       setOwnerProgress(progress)
 
+      // Fetch last Sleeper sync time
+      const { data: lastSync } = await supabase
+        .from('salarycap_sync_log')
+        .select('synced_at, result')
+        .order('synced_at', { ascending: false })
+        .limit(1)
+        .single()
+
+      if (lastSync) {
+        setLastSyncTime(lastSync.synced_at)
+        setSleeperSyncResult({
+          success: true,
+          ...lastSync.result,
+          lastSync: lastSync.synced_at,
+        })
+      }
+
     } catch (err) {
       console.error('Error loading data:', err)
     } finally {
@@ -287,6 +337,66 @@ export default function AdminSalaryCap() {
       })
     } finally {
       setFinalizing(false)
+    }
+  }
+
+  const handlePhaseChange = async (newPhase: string) => {
+    const target = getPhaseConfig(newPhase as LeaguePhase)
+    const current = getPhaseConfig(currentPhase as LeaguePhase)
+    if (!window.confirm(
+      `Move the league from ${current?.label ?? 'no phase'} to ${target?.label ?? newPhase}?\n\n` +
+      `${target?.description ?? ''}`
+    )) return
+
+    setPhaseUpdating(true)
+    try {
+      const { error } = await supabase
+        .from('salarycap_settings')
+        .update({ league_phase: newPhase })
+        .eq('id', 1)
+
+      if (error) {
+        console.error('Error updating phase:', error)
+        alert(`Failed to update phase: ${error.message}`)
+      } else {
+        setCurrentPhase(newPhase)
+      }
+    } catch (err) {
+      console.error('Error updating phase:', err)
+      alert('Failed to update phase')
+    } finally {
+      setPhaseUpdating(false)
+    }
+  }
+
+  const handleSleeperSync = async () => {
+    setSleeperSyncing(true)
+    setSleeperSyncResult(null)
+    try {
+      const response = await fetch(`${apiBase}/api/sleeper-sync-cron`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+      })
+      const data = await response.json()
+      setSleeperSyncResult({
+        success: data.success,
+        trades: data.trades,
+        pickups: data.pickups,
+        drops: data.drops,
+        changes: data.changes,
+        errors: data.errors,
+        lastSync: new Date().toISOString(),
+      })
+      if (data.success) {
+        setLastSyncTime(new Date().toISOString())
+      }
+    } catch (err) {
+      setSleeperSyncResult({
+        success: false,
+        errors: [err instanceof Error ? err.message : 'Unknown error'],
+      })
+    } finally {
+      setSleeperSyncing(false)
     }
   }
 
@@ -364,6 +474,94 @@ export default function AdminSalaryCap() {
             Auction Admin
           </Link>
         </div>
+
+        {/* League Phase Control */}
+        <div className="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+          <h2 className="text-lg font-semibold text-gray-900 mb-4">League Phase</h2>
+          <p className="text-sm text-gray-500 mb-4">
+            Control the current phase of the league. This determines what views and actions are available to owners.
+          </p>
+          {currentPhase === null && (
+            <div className="mb-4 rounded-lg border border-amber-300 bg-amber-50 p-3 text-sm text-amber-800">
+              No league phase is stored yet. Run the phase migrations in Supabase before switching phases.
+            </div>
+          )}
+          <div className="flex flex-wrap gap-2">
+            {LEAGUE_PHASES.map(phase => (
+              <button
+                key={phase.id}
+                onClick={() => handlePhaseChange(phase.id)}
+                disabled={phaseUpdating || currentPhase === null || currentPhase === phase.id}
+                className={`px-4 py-2 rounded-lg font-medium transition disabled:opacity-50 ${
+                  currentPhase === phase.id
+                    ? `${PHASE_COLORS[phase.id]} text-white ring-2 ring-offset-2 ring-gray-900`
+                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                }`}
+                title={phase.description}
+              >
+                {phase.label}
+                {currentPhase === phase.id && <span className="ml-2 text-xs opacity-75">(current)</span>}
+              </button>
+            ))}
+          </div>
+          {phaseUpdating && (
+            <div className="mt-3 text-sm text-gray-500">Updating phase...</div>
+          )}
+        </div>
+
+        {/* Sleeper Roster Sync (In-Season) */}
+        {currentPhase === 'in_season' && (
+          <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-6">
+            <div className="flex items-start justify-between gap-4">
+              <div>
+                <h2 className="text-lg font-semibold text-emerald-900">Sleeper Roster Sync</h2>
+                <p className="text-sm text-emerald-700 mt-1">
+                  Reconcile cap tracking against Sleeper rosters. Runs automatically every Thursday at 6 AM ET.
+                </p>
+                {lastSyncTime && (
+                  <p className="text-xs text-emerald-600 mt-2">
+                    Last sync: {new Date(lastSyncTime).toLocaleString()}
+                  </p>
+                )}
+              </div>
+              <button
+                onClick={handleSleeperSync}
+                disabled={sleeperSyncing}
+                className="px-4 py-2 bg-emerald-600 text-white rounded-lg hover:bg-emerald-700 disabled:opacity-50 font-medium whitespace-nowrap"
+              >
+                {sleeperSyncing ? 'Syncing...' : 'Sync Now'}
+              </button>
+            </div>
+
+            {sleeperSyncResult && (
+              <div className={`mt-4 p-4 rounded-lg ${sleeperSyncResult.success ? 'bg-white' : 'bg-red-100'}`}>
+                {sleeperSyncResult.success ? (
+                  <div className="space-y-2">
+                    <div className="flex gap-4 text-sm">
+                      <span className="font-medium text-blue-600">{sleeperSyncResult.trades || 0} trades</span>
+                      <span className="font-medium text-emerald-600">{sleeperSyncResult.pickups || 0} pickups</span>
+                      <span className="font-medium text-amber-600">{sleeperSyncResult.drops || 0} drops</span>
+                    </div>
+                    {sleeperSyncResult.changes && sleeperSyncResult.changes.length > 0 && (
+                      <div className="mt-2 text-xs text-gray-600 max-h-32 overflow-y-auto">
+                        {sleeperSyncResult.changes.map((change, i) => (
+                          <div key={i}>{change}</div>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                ) : (
+                  <div className="text-red-800">
+                    <div className="font-medium">Sync failed</div>
+                    {sleeperSyncResult.errors?.map((err, i) => (
+                      <div key={i} className="text-sm">{err}</div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
+        )}
 
         {/* Data Sync Section */}
         <div className="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
