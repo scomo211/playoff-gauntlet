@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useParams } from 'react-router-dom'
 import SalaryCapLayout from '../../components/salarycap/SalaryCapLayout'
 import PlayerCard from '../../components/salarycap/PlayerCard'
@@ -10,6 +10,8 @@ import {
   useSalaryCapSettings,
 } from '../../hooks/useSalaryCap'
 import { ROSTER_MAX, BASE_CAP, money } from '../../lib/cap'
+import { supabase } from '../../lib/supabase'
+import type { SalaryCapDeferredDeadCap } from '../../types/salarycap'
 
 // Position labels for grouping
 const POSITIONS = [
@@ -48,6 +50,15 @@ function TagBadge() {
   )
 }
 
+// In-season free agent pickup ($0, no contract years)
+function FaBadge() {
+  return (
+    <span className="inline-block font-data text-[9px] font-bold text-sky-400 bg-sky-400/15 px-[5px] py-[1px] rounded-[4px] ml-[6px]">
+      FA
+    </span>
+  )
+}
+
 // Position colors for section headers
 const POS_COLOR: Record<string, string> = {
   QB: 'text-pos-qb',
@@ -67,6 +78,18 @@ export default function SalaryCapInSeason() {
 
   const { owner, contracts, deadCap, loading } = useSalaryCapTeam(ownerId || '')
   const { net2026: bonusCapTotal } = useBonusCap(ownerId || '')
+
+  // Dead cap from in-season drops; starts next season, so it is not in this season's cap math
+  const [futureDeadCap, setFutureDeadCap] = useState<SalaryCapDeferredDeadCap[]>([])
+  useEffect(() => {
+    if (!ownerId) return
+    supabase
+      .from('salarycap_deferred_dead_cap')
+      .select('*')
+      .eq('owner_id', ownerId)
+      .order('created_at')
+      .then(({ data }) => setFutureDeadCap(data || []))
+  }, [ownerId])
 
   // Player card modal
   const [selectedPlayer, setSelectedPlayer] = useState<{
@@ -210,6 +233,7 @@ export default function SalaryCapInSeason() {
                               {contract.player?.name || 'Unknown Player'}
                               {contract.player?.is_rookie && <RookieBadge />}
                               {contract.is_franchise_tagged && <TagBadge />}
+                              {contract.acquisition_type === 'free_agent' && <FaBadge />}
                             </div>
                           </button>
                           <div className="font-data text-[9px] sm:text-[10.5px] text-fg-subtle truncate leading-tight">
@@ -217,7 +241,9 @@ export default function SalaryCapInSeason() {
                             <span className="hidden sm:inline">
                               {contract.is_franchise_tagged
                                 ? ' · franchise tag'
-                                : contract.acquisition_year && ` · signed ${contract.acquisition_year}`
+                                : contract.acquisition_type === 'free_agent'
+                                  ? ' · free agent pickup'
+                                  : contract.acquisition_year && ` · signed ${contract.acquisition_year}`
                               }
                             </span>
                           </div>
@@ -276,6 +302,27 @@ export default function SalaryCapInSeason() {
                     <div key={dc.id} className="flex justify-between items-center text-[12px]">
                       <span className="text-fg-muted truncate mr-[8px]">{dc.player_name}</span>
                       <span className="font-data font-bold text-flag tabular-nums">${dc.amount}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Future dead cap from in-season drops */}
+            {futureDeadCap.length > 0 && (
+              <div className="bg-surface-panel border border-hairline rounded-[14px] px-[18px] py-[16px] mt-[14px]">
+                <h3 className="text-[14px] font-semibold">Upcoming Dead Cap</h3>
+                <div className="text-[11px] text-fg-subtle mt-[3px] mb-[12px]">
+                  From players dropped this season. Starts in {(settings?.current_season || 2026) + 1}; doesn't affect this year's cap.
+                </div>
+                <div className="space-y-[8px]">
+                  {futureDeadCap.map(d => (
+                    <div key={d.id} className="flex justify-between items-center text-[12px] gap-[8px]">
+                      <span className="text-fg-muted truncate">{d.player_name}</span>
+                      <span className="font-data text-fg-subtle whitespace-nowrap tabular-nums">
+                        <span className="font-bold text-gold-500">${d.amount_per_year}</span>/yr ·{' '}
+                        {d.first_season === d.last_season ? d.first_season : `${d.first_season}–${String(d.last_season).slice(2)}`}
+                      </span>
                     </div>
                   ))}
                 </div>

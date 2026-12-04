@@ -1,4 +1,6 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
+import { createClient } from '@supabase/supabase-js'
+import { requireAdmin } from './_lib/adminAuth.js'
 
 const SUPABASE_URL = process.env.VITE_SUPABASE_URL
 const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY
@@ -1480,15 +1482,23 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     return res.status(500).json({ success: false, error: 'Missing environment variables' })
   }
 
+  const denied = await requireAdmin(createClient(SUPABASE_URL, SUPABASE_SERVICE_KEY), req)
+  if (denied) return res.status(denied.status).json({ success: false, error: denied.error })
+
   const action = req.query.action as string
 
   switch (action) {
+    // Retired 2026-12-03: these delete every owner/player/contract (and dead + bonus cap)
+    // and re-import from last season's Sleeper league or the Google Sheet, which would wipe
+    // in-season changes. The app's contracts are now the source of truth; Sleeper moves go
+    // through /api/sleeper-sync. The handlers are kept below for reference only.
     case 'fetch-sleeper':
-      return handleFetchSleeper(res)
     case 'import-contracts':
-      return handleImportContracts(req, res)
     case 'sync-contracts':
-      return handleSyncContracts(res)
+      return res.status(410).json({
+        success: false,
+        error: `${action} has been retired: it would wipe current contracts. Use the Sleeper Roster Sync panel instead.`,
+      })
     case 'get-state':
       return handleGetState(res)
     case 'init-settings':
@@ -1504,7 +1514,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     default:
       return res.status(400).json({
         success: false,
-        error: 'Invalid action. Use: fetch-sleeper, import-contracts, sync-contracts, get-state, init-settings, import-all-players, import-fantasypros, update-ranks, update-rookies',
+        error: 'Invalid action. Use: get-state, init-settings, import-all-players, import-fantasypros, update-ranks, update-rookies',
       })
   }
 }
