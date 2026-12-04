@@ -9,6 +9,7 @@
  */
 import type { VercelRequest, VercelResponse } from '@vercel/node'
 import { createClient } from '@supabase/supabase-js'
+import { requireAdmin } from './_lib/adminAuth.js'
 import { buildPlan, applyPlan, type BonusCapEntry } from './_lib/sleeperSync.js'
 
 export const config = { maxDuration: 60 }
@@ -21,12 +22,8 @@ const sb = createClient(
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' })
 
-  const token = (req.headers.authorization || '').replace(/^Bearer\s+/i, '')
-  if (!token) return res.status(401).json({ error: 'Sign in required' })
-  const { data: { user } } = await sb.auth.getUser(token)
-  if (!user) return res.status(401).json({ error: 'Sign in required' })
-  const { data: profile } = await sb.from('profiles').select('is_admin').eq('id', user.id).single()
-  if (!profile?.is_admin) return res.status(403).json({ error: 'Admins only' })
+  const denied = await requireAdmin(sb, req)
+  if (denied) return res.status(denied.status).json({ error: denied.error })
 
   const { data: settings } = await sb.from('salarycap_settings').select('league_phase').limit(1).single()
   if (settings?.league_phase !== 'in_season') {

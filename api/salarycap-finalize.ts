@@ -1,5 +1,6 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
 import { createClient } from '@supabase/supabase-js'
+import { requireAdmin } from './_lib/adminAuth.js'
 
 const supabase = createClient(
   process.env.SUPABASE_URL!,
@@ -24,6 +25,9 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method not allowed' })
   }
+
+  const denied = await requireAdmin(supabase, req)
+  if (denied) return res.status(denied.status).json({ success: false, error: denied.error })
 
   try {
     const results = {
